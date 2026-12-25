@@ -1,0 +1,557 @@
+dataset,robot,episodes,wrist_camera,other_cameras,downloads
+ZBKC6H4O2/so101_hil_serl_pick_and_lift_doll001,,30,observation.images.wrist,observation.images.front,219
+saber1209caoke/record-test0821,so101_follower,50,observation.images.hand,observation.images.front,205
+fkmt/record-test_20261016_112602,so_follower,100,observation.images.wrist,observation.images.front,106
+zaringleb/pick_single_cube_so101_with_corrective_actions,so101_follower,181,observation.images.wrist,observation.images.top,226
+Mwuqiu/So100_Four_Tasks,so100,100,observation.images.wristview,observation.images.topview,337
+Biamterdex/record-test,so101_follower,42,observation.images.gripper_cam,observation.images.front,107
+lilkm/pick_cube_franka_panda_30,,30,observation.images.wrist,observation.images.front,269
+Hawkinski/so101-teleop-vials-to-rack-real-supplemental,so101_follower,100,observation.images.wrist,observation.images.front,344
+hrhraj/so100_objects_v1,so100,10,observation.images.gripper,observation.images.laptop,221
+legion1581/sclab-so101-1,so101_follower,32,observation.images.wrist,observation.images.overhead,331
+ill337/so101-bin-lift-6cam-cylroom,so101_follower,540,observation.images.wrist,observation.images.front observation.images.top,392
+aailabkaist/so101_coffee_subtask_2,so_follower,486,observation.images.wrist,observation.images.front,233
+xymit/record-test-video,so101_follower_dora,6,observation.images.image_wrist,observation.images.image_top observation.images.image_top_dep,111
+Rorschach4153/so101_60_new,so101,115,observation.images.wrist,observation.images.side observation.images.topdown,420
+benmayeux/telti_pick,xarm,1092,observation.images.wrist,observation.images.front,505
+lsalomme/so101-d1v1-cube-pick-place,so_follower,50,observation.images.wrist,observation.images.front,401
+kvnptl/so101-teleop-vials-to-rack-real,so101_follower,100,observation.images.wrist,observation.images.front,242
+GuardWellFarm/record-test-ML-11-13.3,so101_follower,70,observation.images.wrist,observation.images.above observation.images.front,97
+jeongwanshin/cube_pick_and_place__cup_cube_20260828_182457,so_follower,1389,observation.images.wrist_cam,observation.images.top_cam,411
+chenproject35/so101_pick_white_box_v2_20260714_182027,so_follower,60,observation.images.wrist,observation.images.front,324
+NeilKim/so100-teleop-record-4,so100_follower,150,observation.images.hand,observation.images.top,318
+shylee/so100_cube,so100,200,observation.images.WristCam,observation.images.FrontCam observation.images.TopCam,431
+cagataydev/so101-tic-tac-toe,so_follower,210,observation.images.wrist,observation.images.top,932
+KyrieDai/so100_ushape_rollout_020000_20261219_014720_703227,so_follower,30,observation.images.wrist,observation.images.top,170
+edgarmoreau/pick_blue_pen_20260821_122739,so_follower,5,observation.images.wrist,observation.images.external,267
+zacapa/SO101_AVE_07,so101_follower,226,observation.images.wrist,observation.images.overhead,970
+k1seul/pick_two_in_order,trossen_ai_solo,99,observation.images.cam_wrist,observation.images.cam_high observation.images.cam_front,344
+ryanpennings/so100_pegcrate_e1,so100,30,observation.images.wristcamera,observation.images.topcamera observation.images.sidecamera,238
+legalaspro/so101-pick-and-place-cube-lerobot-50hz,so101,51,observation.images.wrist,observation.images.top,239
+apayan/so100_key6,so100,50,observation.images.wrist,observation.images.top observation.images.front,321
+XvKuoMing/so101_chess,so101,6095,observation.images.wrist,observation.images.top,248
+jlamperez/record-test,so101_follower,59,observation.images.gripper,observation.images.top,106
+Rango96/lerobot-test,so_follower,100,observation.images.gripper,observation.images.top,110
+zjandaman/record-test_20260618_150903,ur,10,observation.images.wrist,observation.images.side,97
+rsundaraws/so101_arm1_fixedspot,so_follower,101,observation.images.wrist,observation.images.overhead,420
+chans/quantgate-so101-coaster,so_follower,120,observation.images.wrist,observation.images.top,260
+FilippoGorini/vla_kinova_gen3_clutter_pick_place,kinova_gen3_6dof_2f85,500,observation.images.wrist,observation.images.external,439
+lerobot-edinburgh-white-team/abacus_test,so101_follower,10,observation.images.wrist,observation.images.side,104
+tksuzuki/record-test-2_20260506_172513,so_follower,29,observation.images.wrist,observation.images.front,84
+camilasfeijoo/record-test_lego_sort_set10000,so101_follower,50,observation.images.wrist,observation.images.front,135
+ricky0526/so101_pick_mouse_to_box_v1,so101_follower,60,observation.images.wrist,observation.images.side,266
+Ekami/so100,,60,observation.images.wrist,observation.images.front,374
+PersonaAIDev/so101_test_0206,so101_follower,417,observation.images.wrist,observation.images.front,399
+FaLLOUTan/so101_test_merged,so101,30,observation.images.handeye,observation.images.side observation.images.topdown,232
+ofdkvo/so101_pickplace_v1,so_follower,22,observation.images.wrist,observation.images.front,217
+Gowshigan/pick-and-place-so101-150,so101_follower,151,observation.images.wrist,observation.images.front,251
+advanced-control/piper_pickup_mug_merged,,309,observation.images.camera_hand,observation.images.camera_top,222
+dpak0724/so101_tower_of_hanoi,so_follower,101,observation.images.wrist,observation.images.top observation.images.side,225
+CatGoesMeow/testing_lerobot_Jun17_1_20260617_115705,so_follower,5,observation.images.wrist,observation.images.overhead,93
+aslowoldman/so101_paraflex_chip_in_cup_clean,so_follower,57,observation.images.wrist,observation.images.top,364
+k030705/record-test_20261202_154655,so_follower,5,observation.images.wrist,observation.images.front,125
+puneetpanwar/so101-table_cleanup,so101_follower,50,observation.images.wrist,observation.images.front,231
+Chaenn/so101_cube_pick_place_0622,so_follower,102,observation.images.wrist,observation.images.top observation.images.side,271
+howest-duck-sorting/so101-duck-1210,so_follower,251,observation.images.wrist_cam,observation.images.top_cam observation.images.front_cam,249
+shamitwell/dsouza-so101-data,so_follower,173,observation.images.wrist,observation.images.overhead,655
+liuhuanjim013/so100_th_1,so100,210,observation.images.hand,observation.images.top,565
+aryanmadhavverma/so101-pick-place-between-boxes,so101,74,observation.images.wrist,observation.images.overhead,222
+beejee/so100-pencil-holder_20260726_171447,so_follower,50,observation.images.wrist,observation.images.top,255
+ys903/xarm6_pick_place_50_episodes_red_apple_v1,UFACTORY Robot,50,observation.images.wrist,observation.images.front,224
+bpzvk/so101_eraser_plate_real_20260912,so_follower,50,observation.images.wrist,observation.images.top_side,291
+aswinkumar99/LeRobot-SO101-task1-single-sponge-no-distractors-fixed-locations,so_follower,64,observation.images.wrist,observation.images.overhead,266
+kkurzweil/so100_v004,so100_follower,359,observation.images.wrist,observation.images.top,354
+love3165303/so100_pick_ball_colors1,so100,20,observation.images.left_wrist,observation.images.top,209
+tsangb34/robocolosseum-so101-soccer-red_bowl-40episodes,so_follower,40,observation.images.wrist,observation.images.front,506
+klvarshaa/so101_barcode_ep_v5,so_follower,72,observation.images.wrist,observation.images.top observation.images.side,456
+adimunot/so101_pick_yellow_block_in_bowl,so_follower,100,observation.images.wrist,observation.images.overhead,268
+luw84/so101_sfp_insertion,so_follower,111,observation.images.wrist,observation.images.side observation.images.side_nic,265
+T-K-233/koch_k1_pour_shot,koch_k1,80,observation.images.gripper,observation.images.top observation.images.side,678
+Dayanh/so101_cube_to_bowl_v2,so101_follower,45,observation.images.wrist,observation.images.front,289
+gloriaHM/so101-pi05-datacentric-v3,so101_follower,196,observation.images.eye_in_hand,observation.images.side,436
+Juro2008/so101_jenga_old_light,so_follower,30,observation.images.wrist,observation.images.top,296
+jmhf46/so101_push_v2,so_follower,60,observation.images.wrist,observation.images.top,898
+ignite-dohyun/so101_red_cube_5cm_blue_square_v1,so_follower,70,observation.images.wrist,observation.images.top,286
+villekuosmanen/pick_coffee_capsule_merged,arx5,768,observation.images.wrist,observation.images.front,626
+ethanCSL/svla_koch_pick_n_place_vla_steering_height_test2_prompt,koch_follower,60,observation.images.wrist,observation.images.front observation.images.top,161
+mizutoukotori/pick_up_the_block_in_the_same_color_bowl,so101_follower,80,observation.images.wrist,observation.images.top,240
+Deviant65/so101_redcube_3new,so_follower,143,observation.images.wrist,observation.images.top,530
+AutoRLBench/so101_busybox_push_green_button_rollouts_ood_20261125,so-101,1000,observation.images.wrist,observation.images.front observation.images.top,351
+criceldesign/zaku-record-test_v1_20260517_114314,zaku_robot,5,observation.images.wrist,observation.images.front,84
+tobdeu/so100_black_cube_v2,so100_follower,50,observation.images.gripper,observation.images.top,258
+gabrycina/so101-passing-pen,so101_follower,52,observation.images.wrist,observation.images.front,268
+yuz1wan/so100_fold_0227_2,so100,15,observation.images.wrist,observation.images.side,172
+JunhyunKim/pick_and_place_white_cube,so100_follower,72,observation.images.wrist,observation.images.top observation.images.side,241
+ssuleiman/aqtobot_pick_place_box,so101_follower,101,observation.images.gripper,observation.images.top,275
+konstantinZ/pickup-single-cotton,panda_follower,50,observation.images.wrist,observation.images.overhead observation.images.front,292
+RebelDot/single_so101_cubes_extended,so_follower,250,observation.images.wrist,observation.images.top,1630
+molnrb/so101_pick_buried_ball,so_follower,45,observation.images.wrist,observation.images.top,268
+alerest/so100_color_sort_split_20261017,so_follower,164,observation.images.wrist,observation.images.front,241
+HyeonseokE/SO101-teleop_distribute_chocolate_pie_each_plate_40epi,so_follower,40,observation.images.left_wrist,observation.images.top,378
+Congying1112/so100_place_blue_bottle_with_two_cameras2,so100,10,observation.images.onhand,observation.images.top,241
+RoboColosseum/so101-stack-cubes,so_follower,100,observation.images.wrist,observation.images.front,1358
+k1000dai/so101_pick_sushi_shinkansen,so101_follower,100,observation.images.wrist,observation.images.top,266
+vineetr196/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,261
+liorbenhorin-nv/so101_vials_dr_randomized_grasp_250ep_20261008,so101_follower,250,observation.images.wrist,observation.images.external,278
+M3thRocks/so101_test2,so101,50,observation.images.wrist,observation.images.top observation.images.front,574
+sahilapage/so101_pick_block_bowl_20260718_211257,so_follower,50,observation.images.wrist,observation.images.external,225
+bklassen3434/so101_pick_object_20260713_221513,so_follower,90,observation.images.wrist,observation.images.overhead,212
+kasiv008/xarm-robotiq-toy_pick,u850,41,observation.images.wrist,observation.images.top,210
+IceVeryChill/record-test,so101_follower,49,observation.images.wrist,observation.images.side observation.images.top,101
+espejelomar/so101-can-butler,so_follower,44,observation.images.wrist,observation.images.top,477
+Pinset/so101_pick_place_2cam_50_20261008_140403,so_follower,50,observation.images.hand,observation.images.top,214
+taehunkim/so101_pick_cube,so_follower,50,observation.images.wrist,observation.images.top observation.images.front,243
+shutingfan/record-test_20260618_014702,so_follower,20,observation.images.wrist,observation.images.top,91
+raccmattaa/record-test4,so101_follower,35,observation.images.wrist,observation.images.front,86
+azaracla/so101_pick_3dprint,so101_follower,50,observation.images.wrist,observation.images.top,231
+tlpss/ur5e-pick-red-cube-joints,,103,observation.images.wrist_image,observation.images.scene_image,503
+Brocanteur/mascara_pick_cleaned,so_follower,48,observation.images.wrist,observation.images.top observation.images.side,215
+CoRL2026-CSI/SO101-StackBlock_Ours_100epi,so101_follower,100,observation.images.left_wrist,observation.images.top,337
+dreamdifferent/so101_bottle_lerobot_v2,so101,110,observation.images.wrist,observation.images.front,237
+geonmin-kim/rollout-SO101-IQ9-contirollout-groot-n17-mdrift-reset-vertapp-3color-mat2mat-20260901-0809,so_follower,31,observation.images.wrist,observation.images.top,314
+Barbatosu/record-test_20261120_182155,so_follower,100,observation.images.wrist,observation.images.front,110
+BrutalCaesar/phi_so101_cubes_cylinder_lang_v1,so_follower,120,observation.images.wrist,observation.images.front observation.images.top,280
+ravediamond/so101-bowls-policy-rollouts,so_follower,69,observation.images.wrist_camera,observation.images.front_top_camera,433
+bae-air-lab/G1_Dex3_PickVeggis_605ep,Unitree_G1_Dex3_23,605,observation.images.cam_right_wrist,observation.images.cam_left_high,1185
+wcode/so100_test_4_20,so100,20,observation.images.hand,observation.images.top,225
+Gongsta/koch-microcontroller-white-cup,koch_follower,40,observation.images.left_wrist,observation.images.top,113
+gimarchetti/so101-winnie-us5,so101_follower,53,observation.images.gripper,observation.images.top,289
+hjkso1406/so101-4tasks-100eps,so_follower,400,observation.images.wrist,observation.images.top,631
+ddfj34/record-test-20250904-test,so101_follower,50,observation.images.wrist,observation.images.top,169
+danaaubakirova/so100_task_4,so100,25,observation.images.wrist,observation.images.top,187
+TheBobTheBlob/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,273
+liyitenga/so100_pick_dabaitu1,so100,35,observation.images.gripper,observation.images.top,261
+witsense-ai/so101_longhorizon,so101,694,observation.images.wrist,observation.images.top,262
+anondownloader/so101_push_v2,so_follower,60,observation.images.wrist,observation.images.top,308
+r2owb0/so101-DS1,so101_follower,51,observation.images.wrist,observation.images.top,224
+Ved4nt/so101_place_retry,so101,68,observation.images.wrist,observation.images.scene,228
+Raakshass/so100_shape_sorting,so_follower,61,observation.images.cam_wrist,observation.images.cam_high,218
+jasontchan/emg-pick-place-yellow-block,so101_follower,51,observation.images.gripper,observation.images.front,304
+triton7777/so100_dataset_mix,so100,65,observation.images.gripper,observation.images.top,271
+genformai/record-test,so101_follower,54,observation.images.wrist,observation.images.front,100
+jiy0ung/record-test_20260608_180046,so_follower,5,observation.images.wrist,observation.images.top,100
+fatdove/so101-cube-pinkbowl_20260930_232713,so_follower,50,observation.images.wrist,observation.images.front,230
+OG7407/so101_cube_bins,so_follower,100,observation.images.wrist,observation.images.top,244
+Tron-Hayato/record-test_20260828_105027,so_follower,9,observation.images.wrist,observation.images.front,92
+LeoTKM/record-test_20260621_132657,so_follower,70,observation.images.wrist,observation.images.front,90
+nikodembartnik/so101_pencil_holder_3,so_follower,100,observation.images.wrist,observation.images.top,398
+Zekai-Chen/so101_pi05_pick_place_3cam,so_follower,300,observation.images.wrist,observation.images.top observation.images.side,395
+UD77/latchbench-so101-v1,so101_follower,600,observation.images.wrist,observation.images.front,273
+BrianMIR1/so101_wristcam_dataset_v2,so_follower,80,observation.images.wrist,observation.images.top,253
+fbeltrao/so101_unplug_cable_2,so101,30,observation.images.wrist,observation.images.front,350
+Hale-Sage/record-test,koch_follower,581,observation.images.wrist,observation.images.front,194
+Levijoo/record-test-v2,so101_follower,50,observation.images.wrist,observation.images.top,102
+nisiwaki/lerobot-test_r,so101_follower,20,observation.images.wrist,observation.images.front,127
+slowturtle99/so100_pick_place_blocks,so100,50,observation.images.wrist,observation.images.top,487
+coport-uni/FR5_pick_red_colored_marker_to_box,fairino_follower,100,observation.images.hand,observation.images.top_left observation.images.top_right,214
+szfforever/so101_60hz,so101,5,observation.images.wrist,observation.images.side observation.images.topdown,235
+kdark007/record-test_20261216_104738,so_follower,5,observation.images.wrist,observation.images.top,140
+hwanghwijun/so101lap_t2,so101_follower,50,observation.images.wrist,observation.images.front,224
+trigrip/record-test_all_pickplace,so_follower,8,observation.images.wrist,observation.images.overview,200
+yangxinye/real_so101_record_v1,so_follower,90,observation.images.cam_hand,observation.images.cam_front observation.images.cam_side,361
+Malattar99/record-test4,so101_follower,50,observation.images.wrist,observation.images.front,90
+Sengankou/so101_fold_towel,so101_follower,180,observation.images.wrist,observation.images.top_left observation.images.top_right,425
+aaron-ser/so101-dice-pickup-dataset,so101_follower,70,observation.images.gripper,observation.images.above,317
+LightwheelAI/so101-pick-pen,so101_follower,61,observation.images.wrist,observation.images.front,465
+Youngermaster/so100_medicamentos,so_follower,200,observation.images.wrist,observation.images.top,261
+kagachi2018/so101_pick_red_pink_ball,so_follower,240,observation.images.wrist,observation.images.front,567
+BlankHead/PickPlace_staticMarker,so_follower,76,observation.images.wrist,observation.images.side,236
+DataLabHell/so100_stack_cubes_4cam_20260904_113909,so_follower,100,observation.images.gripper,observation.images.right_side observation.images.front observation.images.left_side,261
+kinghanse/pick_salad,so101_follower,150,observation.images.wrist,observation.images.top,472
+audreyrose/record-test-11-6.2,so101_follower,5,observation.images.wrist,observation.images.front observation.images.above,96
+Umang-Bansal/so101_pickbox_vr,so_follower,60,observation.images.wrist,observation.images.front,219
+GreenIsGood/pick_scan_and_place_warehouse_boxes_05_06_01_smthng,mycobot320,178,observation.images.wrist,observation.images.top_web,452
+gabhinav001/so101_tape_clean,so_follower,50,observation.images.wrist,observation.images.front,245
+Kimz1/so100-teleop-record-0827-4,so100_follower,25,observation.images.hand,observation.images.top,225
+NeuramateSUSU/so101_penholder_demo_v2,so101_follower,30,observation.images.wrist,observation.images.front,303
+lerobot/svla_so100_pickplace,so100,50,observation.images.wrist,observation.images.top,6629
+xzxg/svla_so100_pickplace,so100,50,observation.images.wrist,observation.images.top,164
+nbaron99/record-test_pink_sponge5,so100_follower,50,observation.images.wrist,observation.images.top,188
+jtz18/pick_up_duck_so101,so101_follower,20,observation.images.wrist,observation.images.front,287
+haoxiangpeng/record-test_20260804_132029,so_follower,77,observation.images.wrist,observation.images.top,100
+matthias88/record-test-50-opt,so101_follower,50,observation.images.wrist,observation.images.top,85
+alimerido/rollout_so101-real-pi05-50ep-3k_20261129_114744,so_follower,5,observation.images.wrist,observation.images.top,236
+wangxun1010/record-test_20261202_155341,so_follower,5,observation.images.wrist,observation.images.top,158
+nevertmr/so101_cup_bluecircle_1task_var,so_follower,20,observation.images.wrist,observation.images.front,244
+Jiamo0912/so101-stack-bowls,so_follower,100,observation.images.wrist,observation.images.front,297
+whosricky/so101-megamix-v1,so101_follower,400,observation.images.gripper,observation.images.top observation.images.front,416
+SalZa2004/so101_insert_actuator_into_camera_mount,so-101,60,observation.images.wrist,observation.images.top observation.images.top_depth,238
+andy309/so100_0311_1152,so100,52,observation.images.wrist_right,observation.images.top,364
+kiteml/so101-v3-tray-pick-place,so_follower,66,observation.images.gripper,observation.images.top,218
+Priyakarna/SO101-GreyEraser-PickPlace,so_follower,961,observation.images.wrist,observation.images.overhead,286
+KTH03/so101_pickplace,so101_follower,40,observation.images.wrist,observation.images.top,227
+Beilinghamburger/so100_200,so100_follower,200,observation.images.wrist,observation.images.front,270
+robosta-tr04/so101_pick_place,so_follower,10,observation.images.wrist,observation.images.front,210
+asukaworld30/record-test_20260630_100404,so_follower,30,observation.images.wrist,observation.images.front,142
+Twu31/so101_hand_blue_napkin,so101_follower,101,observation.images.handeye,observation.images.front,927
+muyiyunzi/so100_double_cam_max6_0917,so100_follower,59,observation.images.wrist,observation.images.front,188
+joadv/so101-test,so101_follower,50,observation.images.wrist,observation.images.top,282
+jachansantiago/pick_can_place_plate_150_trimmed,piper,150,observation.images.wrist,observation.images.front,247
+sammy-labs/brickbot_so101_wall,so_follower,300,observation.images.wrist,observation.images.front,320
+ngustj/rollout_pen_pick_place_hil_20260917_134525,so_follower,151,observation.images.wrist,observation.images.top,240
+eetudigi/record-test_20261104_175931,so_follower,50,observation.images.wrist,observation.images.top,105
+dhruv1672/so101-peg-test-M7-recovery-frozen-encoder,so101_follower,90,observation.images.wrist,observation.images.overhead,328
+Louis1283/so101-cup-pyramid,so_follower,50,observation.images.wrist,observation.images.front,444
+swapnilpaul/so101_cube_pickplace_pilot_20261120_174602,so_follower,50,observation.images.handeye,observation.images.front,386
+Sri-Varshini/so101_clean_spilled_liquid_60ep,so_follower,67,observation.images.wrist,observation.images.top,468
+yadan0418/pushCube_so101,so101_follower,50,observation.images.wrist,observation.images.top,263
+frk2/so100largediffcam,so100,50,observation.images.wrist,observation.images.top,294
+Mau124/record-test-4_20260726_185059,so_follower,100,observation.images.wrist,observation.images.top,92
+r1c0fede/pick_red_object_and_place_in_cup_20261203_170831,so_follower,40,observation.images.wrist,observation.images.top,268
+Cache-SCA/SO101-teleop_stack_RGBblock_on_bluedish_100epi_more,so_follower,100,observation.images.left_wrist,observation.images.top,571
+zzzlamb/so100_test2_clean,so_follower,640,observation.images.hand,observation.images.top,183
+Stands99/so101_pickplacepen_box_v1,so_follower,75,observation.images.wrist,observation.images.top,594
+haruki-abe/record-test4,so101_follower,10,observation.images.wrist,observation.images.front,113
+ricorprecio/so101_pick_place_block_100episodes,so_follower,100,observation.images.wrist,observation.images.overhead,325
+neverlish/record-test-20261104-1,omx_follower,20,observation.images.wrist,observation.images.front,95
+Nicoticoni/so101_cupstack_v1,so101_follower,60,observation.images.wrist,observation.images.top,454
+ranjith3567/pick_place_yellow_block_20261022_200540,so_follower,52,observation.images.Wrist,observation.images.Top observation.images.Side,270
+YiyangHuang/record-test,so101_follower,15,observation.images.hand,observation.images.front,110
+IMsubin/omx_f_pick_place_fruit,omx_f,74,observation.images.wrist_cam,observation.images.top_cam,240
+chen4803/pick_place_0422,so_follower,103,observation.images.wrist,observation.images.front,218
+freeticket/so101_pick_place_20260926_121448,so_follower,50,observation.images.wrist,observation.images.overhead,213
+tonifuc3m/so101-three-cams-v0-id-stratified,so_follower,125,observation.images.wrist,observation.images.top observation.images.front,248
+LeRobot-worldwide-hackathon/331-Garlic_getters-so100_garlic,so100,50,observation.images.wrist_camera,observation.images.overhead_camera,355
+JiabinQ/so101_pick_place,so101_follower,50,observation.images.wrist,observation.images.front,266
+DorayakiLin/yzw_so100_stack_cube_to_test_gr00t_wrist_v2,so100,100,observation.images.wrist,observation.images.above,219
+yamilama/record-test17,so101_follower,10,observation.images.wrist,observation.images.top,84
+IlyaGusev/so101_pick_gum,so_follower,155,observation.images.wrist,observation.images.overhead,1456
+ilab-kanti-gl/so101_gray_cube_box_2cam,so_follower,50,observation.images.wrist,observation.images.top,227
+Femurdev/record-test,so101_follower,22,observation.images.wrist,observation.images.side observation.images.top,128
+LiDong2002/so100_pickplace0420,so_follower,100,observation.images.wrist,observation.images.front,161
+SurajChess/so101_dataset_tape1,so101_follower,250,observation.images.wrist,observation.images.front,345
+777im/so101_pick_plug_insert_v5_v6,so_follower,72,observation.images.wrist,observation.images.top,310
+michellelxliu/pick-blue-usb-dagger2,so101_follower,92,observation.images.wrist,observation.images.scene,270
+attilczuk/2025.08.09_record-test1,so101_follower,9,observation.images.wrist,observation.images.top,86
+zchn/so101_green_grip_DG44,so_follower,1651,observation.images.handeye,observation.images.front,267
+chocolat-nya/record_test100_2,so101_follower,107,observation.images.wrist,observation.images.front,159
+AS-Robotics/Pick-and-Place-dataset_so100_pickplace,so100_follower,130,observation.images.wrist,observation.images.top,226
+LINGAGN/record-test,so100_follower,103,observation.images.wrist,observation.images.front,193
+a9sl1/record-test_20260521_132402,so_follower,5,observation.images.wrist,observation.images.front,94
+khanhnd61/so101-multi-task,so_follower,60,observation.images.wrist,observation.images.front,507
+AkashKarnatak/pick-n-place-multi,so101_follower,140,observation.images.wrist,observation.images.top,209
+idilow/so101_pickplace_red_bottle_20260605_095433,so_follower,50,observation.images.wrist,observation.images.top,266
+edgarcancinoe/soarm101_pickplace_orange_060e_tw_closed,so100_follower,60,observation.images.wrist,observation.images.top,257
+AdithyaRajendran/so101_grab_brain_t2,so101_follower,239,observation.images.wrist,observation.images.front,299
+snjzz38/so101_grab_ball_D40-R2-P_20261004_161317,so_follower,80,observation.images.wrist,observation.images.front,235
+av120/record-test-2-cameras-111-new,so_follower,68,observation.images.wrist,observation.images.top,111
+Aiden82/so101_record_test_260114,so101_follower,5,observation.images.wrist,observation.images.front,98
+pranavsaroha/so100_medicine_0605,so100,40,observation.images.left_wrist,observation.images.overhead observation.images.side_camera,363
+yg-dev/v2_record_test,koch_follower,6,observation.images.wrist,observation.images.top,94
+b-o-r-u/record-test_20261207_163327,so_follower,5,observation.images.wrist,observation.images.side,105
+Schrunk/so101_actuate_tea_dispenser_20261110_163202,so_follower,50,observation.images.wrist,observation.images.top,264
+Taisanson/record-test,so_follower,56,observation.images.wrist,observation.images.front,106
+vraiRobotLab/so101-mm-blue-cube-blue-box-cartesian-2026-07-30,so101,150,observation.images.wrist,observation.images.top,317
+radioKale/so100_cr_pick_06_20260609_121925,so_follower,50,observation.images.wristCam,observation.images.topCam,165
+CyanMask/record-test_20261211_121855,so_follower,18,observation.images.wrist,observation.images.top,157
+autbotix/record-test_20260803_202938,so_follower,5,observation.images.wrist,observation.images.front,92
+youliangtan/so101-table-cleanup,so101_follower,80,observation.images.wrist,observation.images.front,1641
+Xiaoyan97/red_ball_pickplace,so100_follower,43,observation.images.gripper,observation.images.front,308
+rimshidali/so101_gamepad_task,so_follower,44,observation.images.wrist,observation.images.overhead,424
+ayazhan/pen_pickup_20261108_174043,so_follower,88,observation.images.wrist,observation.images.front,292
+BobShan/pick_merge_v2.1,FRarm,283,observation.images.left_wrist,observation.images.top,351
+pargup/so100_blue_bottle,so100_follower,43,observation.images.wrist,observation.images.overhead,176
+henrique-ferrolho/so100_test,so100,50,observation.images.camera_wrist,observation.images.camera_overhead,215
+NotAyushXD/so101-arm-pickupbowl50episodes_correctedlight,so_follower,50,observation.images.wrist,observation.images.front,210
+Tacoin/so101_pick_place_50,so_follower,216,observation.images.wrist,observation.images.front observation.images.top,494
+vbeskrovnov/so101-pick-white-sensor-v3,so_follower,111,observation.images.wrist,observation.images.top,291
+weiwei0808/record-test2,so100_follower,51,observation.images.gripper,observation.images.side,204
+sreak1089/pen_pickup_dataset_sreak,so101_follower,127,observation.images.wrist,observation.images.front,323
+GustavoDLRA/record-test-kitchen-sorting-bicam4,so_follower,500,observation.images.wrist,observation.images.front,146
+GreenAvocado92/so100_pickplace_30,so100,30,observation.images.wrist,observation.images.side,179
+fport/tic-tac-toe-so101-x-round1,so_follower,46,observation.images.wrist,observation.images.top,402
+samuelajala01/so101-red-cube-pick-27,so_follower,27,observation.images.wrist,observation.images.front,270
+Kamna0321/so101_persepsi_robot_20260625_194723,so_follower,50,observation.images.wrist,observation.images.front,221
+tomozooooon/so101_visual_prompt_left_100ep,so_follower,100,observation.images.wrist,observation.images.front,244
+kimz1121/UR5e_ros2_moveit_servo_pick_apple_2025_08_11_12_11_02,ur5e_moveit_servo,40,observation.images.wrist,observation.images.side observation.images.top,347
+hinlole/lerobot_test1,nexarm_follower,20,observation.images.wrist,observation.images.top,82
+radiuson/record-test-red,so101_follower,25,observation.images.wrist,observation.images.top,107
+Ellison9527/so101_pick_ball_145_recomputed_stats,so_follower,145,observation.images.wrist,observation.images.top,228
+seogenis/augmented_so101_test,so101,50,observation.images.wrist,observation.images.laptop,280
+ryotayagi/so101-gear-assembly-test0619_1,so101_follower,100,observation.images.wrist,observation.images.side,366
+BrunoM42/shelf_picking_resized,gello,276,observation.images.wrist_camera,observation.images.side_1_camera observation.images.side_2_camera,350
+wkal/so101_home_pick,so101_follower,80,observation.images.wrist,observation.images.front,213
+YutaMiura/tp_tray_pick_place,so101_follower,50,observation.images.hand,observation.images.front,218
+aivanni/so101-puzzle-v6,so_follower,58,observation.images.wrist,observation.images.front,301
+amais23/so101_cube_pouring,so_follower,100,observation.images.wrist,observation.images.front,285
+Leo3215/lerobot_smolvla_test_dataset_a,so_follower,52,observation.images.wrist,observation.images.front,86
+joelsung/so101_orange_pickplace,so101_follower,40,observation.images.wrist,observation.images.top,221
+Mark-Teeratorn/record-test-snack2_20260701_221026,so_follower,50,observation.images.wrist,observation.images.top,112
+jackdzk/pick_place_charger_soarm101-2cam,so_follower,175,observation.images.wrist,observation.images.top,292
+brouthen/so101_pick_striped_all,so_follower,314,observation.images.wrist,observation.images.top,233
+zwonzis/xarm7-pick-orange-ball,xarm7,56,observation.images.wrist,observation.images.side,555
+MoeOver/record-test5,bxi_arm,17,observation.images.wrist_camera,observation.images.overhead_camera,84
+cpoisson/so101_drop_on_block,so_follower,52,observation.images.wrist,observation.images.front,329
+shilpitha-03/so101_cube_in_box,so_follower,50,observation.images.wrist,observation.images.front,282
+anvayajmera/pick_up_put_down_v6,so101_follower,39,observation.images.wrist,observation.images.side observation.images.top,262
+shawntan72/pick_and_place_pill_bottle_1,so100,50,observation.images.gripper,observation.images.overhead,406
+ducido/probe-push-drop-SO101-pick-and-place-211106,so_follower,5,observation.images.wrist,observation.images.top observation.images.top_depth,220
+hangwu/koch_pick_terminal,koch,85,observation.images.wrist,observation.images.top observation.images.side,710
+Loki0929/so100_lan,so100,800,observation.images.wrist,observation.images.laptop observation.images.third,1229
+BaDuc/so101_ground_L1_official,so_follower,120,observation.images.wrist,observation.images.external,263
+zsoo0o/so101_color_cup_3task,so_follower,96,observation.images.wrist,observation.images.top,413
+Ishaan-codes11/pick_place_glass_cup_combo11_20261207_20261208_224323,so_follower,50,observation.images.wrist,observation.images.front,259
+psg777/so100test1,so101,5,observation.images.gripper,observation.images.bird,173
+arminfg/so101-pick-cube,so_follower,83,observation.images.wrist,observation.images.front,247
+Jacob-Brokloff/so101_pen_in_box,so_follower,51,observation.images.wrist,observation.images.top,291
+lamborghini3030/so101_testG,so_follower,24,observation.images.gripper,observation.images.front,299
+anvilbot-patrickhhh/SO101_PickAndPlace_3cams,so101_follower,50,observation.images.wrist,observation.images.front observation.images.top,434
+siyavash/so101_test,so101,50,observation.images.wrist,observation.images.laptop,399
+vladimirmodylevskii/so100_pickplace_v1,so_follower,91,observation.images.wrist,observation.images.side,171
+osonic/record-test,so_follower,5,observation.images.wrist,observation.images.front,84
+wantobcm/so101_box2bowl,so101_follower,162,observation.images.wrist,observation.images.front,415
+YamatoJ21/record-test,so101_follower,5,observation.images.wrist,observation.images.front,123
+EverNorif/so101-table-cleanup,so101_follower,82,observation.images.wrist,observation.images.front,242
+SJun99/pick_and_place_260624_logic,so_follower,100,observation.images.wrist,observation.images.top,235
+digas99/so101_screwdriver_box,so_follower,520,observation.images.wrist,observation.images.top,225
+shane1027/record-test,so101_follower,10,observation.images.wrist,observation.images.top,96
+wego-hansu/piper_tele_pick_cars_033_F,piper_follower,39,observation.images.hand,observation.images.top,231
+weiye11/so100_410_zwy,so100,101,observation.images.wrist_left,observation.images.top,202
+PranavClustreX/so101_barcode_scanner_v1.2,so_follower,61,observation.images.wrist,observation.images.top,273
+lenawngr/pick-place_leader-in-frame,so_follower,90,observation.images.gripper,observation.images.top,226
+yanshi-robotics/so101-snack-sorting-v2-train-pi05,so_follower,96,observation.images.wrist,observation.images.top,360
+jellyho/droid_merged_skills_picking,Franka,301,observation.images.wrist_left,observation.images.side_view_1_left,230
+giovipeg/record-test,so101_follower,39,observation.images.wrist,observation.images.front observation.images.top,207
+superiorcave/record-test,so101_follower,25,observation.images.wrist,observation.images.side observation.images.top,86
+avea-robotics/so101_chess_pick_place_cont,so101_follower,13,observation.images.wrist,observation.images.top,275
+boyangs235/so100-Pick-Place_dataset_Put-square-in-bowl,so100,105,observation.images.gripper,observation.images.top,671
+amber2713/record-test_plus,so101_follower,32,observation.images.wrist,observation.images.front,86
+denys1912/so101_cube_in_box_v2_20260803_193625,so_follower,260,observation.images.wrist,observation.images.top,370
+ylxfda/record-test,so101_follower,20,observation.images.wrist,observation.images.top,102
+dmowns/so101_pick_place_items,so_follower,423,observation.images.wrist,observation.images.front,531
+26L/pick_and_place_pumpkin_04,omx_follower,35,observation.images.wrist,observation.images.front,371
+jstar2/record-test,so101_follower,31,observation.images.wrist,observation.images.front,177
+shubham4413/erh_so101,so_follower,300,observation.images.wrist,observation.images.scene,490
+Mashrafi163/so101_stressball_bowl_20261127_184008,so_follower,10,observation.images.wrist,observation.images.top observation.images.side,226
+pbvr/so101_test003,so101,150,observation.images.handeye,observation.images.side observation.images.topdown,254
+io-intelligence/so101_stack_cups,so_follower,660,observation.images.wrist,observation.images.front observation.images.top,622
+Shizhec/xarm6_pick_toy_to_bowl_joint_v3,UFACTORY Robot,75,observation.images.wrist,observation.images.front,290
+WY1007/so101_cube_green_v1_20261204_003922,so_follower,50,observation.images.wrist,observation.images.top,343
+Mario12355/nexarm_chess_v2_so101,nexarm_follower,90,observation.images.wrist,observation.images.scene,453
+Pix4Geeks/so101_v1,so101,10,observation.images.wrist,observation.images.top,229
+dnn1002/so101_pickup_3_cameras_20260716_161918,so_follower,82,observation.images.gripper,observation.images.top observation.images.side,323
+jackcbrown89/so-arm101-spoon-pick-and-place-v2,so_follower,66,observation.images.wrist,observation.images.top observation.images.side,311
+knight7024/pick_and_place_hair_roll_final,so_follower,60,observation.images.wrist,observation.images.top,239
+SieloRobotics/rebot_pick_place,rebot_b601_follower,512,observation.images.wrist,observation.images.top,312
+aShunSasaki/so101_pp_stationery_5obj_lightbox,so_follower,416,observation.images.wrist,observation.images.top,422
+Elvinky/pick_green_block_into_box,so_follower,102,observation.images.right_wrist,observation.images.right_front,216
+luchuanming/record-test,so_follower,24,observation.images.wrist,observation.images.front,161
+wata244/record-test_20261127_113856,so_follower,5,observation.images.wrist,observation.images.top,156
+mwhnh10/pick_two_cube_dataset,so_follower,151,observation.images.wrist,observation.images.side,421
+RyutaroMurayama/record-test,so101_follower,10,observation.images.wrist,observation.images.overhead,138
+sudori0127/rollout_smolvla_pick-cube2_20261126_145828,so_follower,10,observation.images.wrist,observation.images.overhead,270
+bendca61/so101-surface-transfer-v1,so101_physical_wrapped,54,observation.images.cam_wrist,observation.images.cam_high observation.images.cam_high_depth observation.images.cam_high_depth_vis,303
+stepdc/record-test,so101_follower,50,observation.images.wrist,observation.images.top,260
+maeste/record-test2_20260521_092512,so_follower,50,observation.images.wrist,observation.images.front,86
+shenjianliang/so101_tower,so101,192,observation.images.wrist,observation.images.front,548
+Kishgard/fleximu_so101_pickup,so_follower,203,observation.images.wrist,observation.images.front,310
+hugsuz/pick_and_place_20261110_115155,omx_follower,9,observation.images.wrist,observation.images.top,283
+miketangmk/so101_table_sort_v3,so_follower,115,observation.images.wrist,observation.images.front,282
+fleford/record_test_11_2mrg4,so101_follower,420,observation.images.wrist,observation.images.top,92
+cchenalds17/so101_sra_hri_tasks_2cam,so101_follower,48,observation.images.wrist,observation.images.front,221
+jonathm126/so101_pick_pen,so101_follower,76,observation.images.wrist_cam,observation.images.top_cam,214
+MaxT90/so101-pick-place,so_follower,50,observation.images.wrist,observation.images.overhead,212
+HIT-Robotics/Pick_and_Place_20261109_120057,ur5e,63,observation.images.wrist_cam,observation.images.top_cam,265
+zeuzei/pick_place_so101_battery_sort_9v_aa_330eps,so_follower,330,observation.images.wrist,observation.images.top,218
+maximellerbach/so101-fineart-mixed-v1,so_follower,4000,observation.images.wrist,observation.images.front,404
+satyamtud/so101_cube_pick_act_20260928_214631,so_follower,50,observation.images.wrist,observation.images.top,251
+shattori/so101_pick_place_thor,so_follower,100,observation.images.wrist,observation.images.overhead,212
+xphirobotics/rollout_so101-pi05-black-blue-cubes,so_follower,20,observation.images.gripper,observation.images.front,442
+yusuflee22/tape_measure_pick_place,so_follower,117,observation.images.wrist,observation.images.overhead,249
+karimnihal/so101-pen-cup,so101_follower,25,observation.images.wrist,observation.images.front,224
+Magikidtustin/record-test_20261206_173953,so_follower,5,observation.images.wrist,observation.images.top,136
+Delcastillo8/so101_cube_to_tray,so_follower,50,observation.images.wrist,observation.images.overhead,265
+xsatvik/picknplace_vegetables_pan_new_11,so100_follower,47,observation.images.gripper,observation.images.front observation.images.top,235
+superhutudan/lerobot_test_5,,30,observation.images.camera_wrist_right,observation.images.camera_high,110
+acleary/vega_pick_and_place_wristcam,vega_1p_follower,200,observation.images.right_wrist_camera,observation.images.base_front_camera,211
+1q2w3er1234/pick_and_place_block,ur3,50,observation.images.hand_camera,observation.images.top_camera,327
+furuya02/so101-duck-pickplace-v21,so101_follower,50,observation.images.wrist,observation.images.front,327
+LeeAfe/so101-megamix-v1,so101_follower,400,observation.images.gripper,observation.images.top observation.images.front,234
+lichtphyz/so101_block_to_bin_v3,so_follower,125,observation.images.wrist,observation.images.front,310
+sohxms/so101_real_pickplace_2cam_v1_final,so_follower,51,observation.images.wrist,observation.images.scene,277
+OtterBanana/pickup-ball_003,so101_follower,60,observation.images.wrist,observation.images.front observation.images.top,290
+eundong123/so101,so_follower,180,observation.images.wrist,observation.images.top,230
+chunbae27/pick-cube-rainbow-v2,so_follower,121,observation.images.wrist,observation.images.front,248
+liamlau/svla_so100_sorting,so100,52,observation.images.wrist,observation.images.top,257
+jlitch/so100multicam3,so100,25,observation.images.wrist,observation.images.overview2,174
+Yanis7777/so100_duck,so100,50,observation.images.wrist_camera,observation.images.overhead_camera,452
+Dev-devadath/so101-chess-pick-raw,so_follower,271,observation.images.wrist,observation.images.top,436
+hungdo2401/gym_hil_pickplace_bin_keyboard,,50,observation.images.wrist,observation.images.front,255
+sreetz-nv/so101_teleop_vials_rack_left_real_50,so101_follower,49,observation.images.wrist,observation.images.front,255
+VoicAndrei/so100_cubes_three_cameras,so100,150,observation.images.wrist,observation.images.top,297
+robosta-tr03/so101_pick_place,so_follower,10,observation.images.wrist,observation.images.front,224
+MSSerg/so101-figure-shape-placement-v1,so101,300,observation.images.wrist,observation.images.top,223
+bowenszhu/rebot-b601-t1-pick-place,rebot_b601_rs_px6d_w2l,50,observation.images.wrist,observation.images.scene,250
+TangyKiwi/record-test,so101_follower,50,observation.images.wrist,observation.images.top observation.images.front,238
+Mariaceleste12/so101_pickplace_v4,so_follower,167,observation.images.wrist,observation.images.front,266
+ebulochkin/bv_so101,so101_follower,792,observation.images.wrist,observation.images.top,475
+BUasY3Phospo/candy_pick,so100,155,observation.images.wrist,observation.images.top,352
+RoMALab/so101_stacking_without_orange_blue,so101_follower,251,observation.images.wrist,observation.images.front,259
+adrrrobo/rollout_Pick_and_Place_20260517_134015_20260518_201724,so_follower,31,observation.images.wrist,observation.images.front,432
+uuysi/record-so101-test4,so101_follower,10,observation.images.handeye,observation.images.front,170
+Miical/record-test-2,so_follower,10,observation.images.wrist,observation.images.top,90
+rgarreta/so100_dataset1,so100_with_koch,30,observation.images.wrist,observation.images.front,246
+sadhana1818/record-test,so_follower,50,observation.images.wrist,observation.images.front,85
+cieclr/record-test,omx_follower,20,observation.images.wrist,observation.images.front,137
+younghwan-chae/so101-v2,so101_follower,95,observation.images.hand,observation.images.top,269
+kmg0620/so101_bomb_pick_place_v1,so_follower,103,observation.images.wrist,observation.images.overhead,564
+1nF0rmed/pick_up_and_drop_cube,so101_follower,55,observation.images.wrist,observation.images.top,298
+anzelesnik/svla_so100_pickplace,so100,50,observation.images.wrist,observation.images.top,161
+LinhanWang/koch_low_box_red_cap_train,koch_follower,50,observation.images.wrist,observation.images.front,169
+goodoil/so100_pickplace,so_follower,20,observation.images.wrist,observation.images.top,157
+jenyao/so101-pick-place-dataset,so101_follower,30,observation.images.handeye,observation.images.front,210
+pavannanjunda333/so101_pi05_black_blue_cubes,so_follower,100,observation.images.gripper,observation.images.front,240
+tenkau/record-test,so101_follower,184,observation.images.wrist,observation.images.laptop,114
+vednot25t/so100_test,so100,56,observation.images.hand,observation.images.laptop,182
+Juhee0123/lerobot-record-test1_20260508_174008,omx_follower,5,observation.images.wrist,observation.images.top,70
+easonjcc/so100_test-05,so100,30,observation.images.hand,observation.images.front-L observation.images.front-R,401
+edouardfoussier/so101_pick_red_ball,so_follower,78,observation.images.wrist,observation.images.front,266
+Jinn686/record-test,so_follower,50,observation.images.wrist,observation.images.front,89
+Sah1lMane/so101_pick_three,so_follower,93,observation.images.wrist,observation.images.top,613
+GeoGebra2/so101-lego-colors-v3,so_follower,801,observation.images.wrist_left,observation.images.desk_view,425
+allday-technology/shawn-pickup2,trossen_ai_stationary,51,observation.images.cam_left_wrist,observation.images.cam_high,284
+TheRealDickens/so101_pick_place_70,so101_follower,70,observation.images.wrist,observation.images.front,211
+htrbao/lerobot-RoboMME-PickXtimes,panda,100,observation.images.wrist_camera_rgb,observation.images.front_camera_rgb,224
+Kazu1232/record-so101-B_warp50,so101_follower,50,observation.images.wrist,observation.images.front,249
+dop0/koch_pick_terminal,koch,50,observation.images.wrist,observation.images.side observation.images.top,745
+monshinawatra/so101-put-sachet-dataset,so_follower,90,observation.images.wrist,observation.images.front,224
+polrolnik2/so101_candy,so_follower,200,observation.images.wrist,observation.images.top,313
+philippeapra/so100_cube_bowl_20261126_232602,so_follower,70,observation.images.wrist,observation.images.front,407
+cueng/so101_demo_bowl,so_follower,1000,observation.images.wrist,observation.images.top,426
+Ahi-Yu/so100_pengripD,so100,275,observation.images.WristCam,observation.images.FrontCam observation.images.TopCam,182
+sage0316/pick_3objects_v2,omx_follower,156,observation.images.wrist,observation.images.front,276
+Eshwar-2123/pick_place_blue_cube_box_20260701_173533,so_follower,116,observation.images.wrist,observation.images.front,220
+LemonadeDai/so100_coca,so100,50,observation.images.wrist,observation.images.top,392
+hust123/so101_surface_inspect_20261215_100944,so_follower,45,observation.images.wrist,observation.images.top,365
+ankithreddy/so101_pickplace_tools,so101_follower,90,observation.images.images.wrist,observation.images.images.top,541
+Jiangeng/so100_413,so100,50,observation.images.wrist_left,observation.images.top,311
+aakashv100/so101-pick-place-positions,so_follower,50,observation.images.gripper_cam,observation.images.top_cam,448
+sachinkum0009/record-test2,so101_follower,52,observation.images.wrist,observation.images.front,117
+Octa7000/so101_pick_cube_hand,so_follower,51,observation.images.wrist,observation.images.front,245
+Leyo/pickplace2,,15,observation.images.wrist,observation.images.side,297
+physicalairi/so101_1200ep_dataset_20260803_104129,so_follower,650,observation.images.wrist,observation.images.overhead,600
+sebastiandavidlee/record-skylark-test,so101_follower,8,observation.images.wrist,observation.images.front,86
+AivexRoboticsGroup/omy_f3m_Pickplace_260131,omy_f3m,138,observation.images.cam_wrist,observation.images.third_view,224
+cerealkiller2527/so101_rayban_quality_assessment_002,so101_follower,39,observation.images.wrist,observation.images.front_top observation.images.side_left,398
+acyanbird/so100_test_red,so100,21,observation.images.wrist,observation.images.top,193
+MikelRubi/so101-pick-cube_20261024_223612,so_follower,49,observation.images.wrist,observation.images.front,268
+ckirk/recordtest,so101_follower,10,observation.images.wrist,observation.images.side observation.images.top,99
+Thorns07/so100_test_diffusion_grasp,so100,25,observation.images.eyeonhand,observation.images.laptop1,305
+edge-inference/cohab-so101-pick-orange-dataset,so101_follower,100,observation.images.wrist,observation.images.front,383
+Guitar-Fan/ballhit2-record-test,so101_follower,30,observation.images.wrist,observation.images.side observation.images.top,154
+wockd/Pick-from-Shelf-1204-100,so101_follower,80,observation.images.wrist,observation.images.top,590
+BrennanDrake/record-test_20261213_193744,so_follower,10,observation.images.wrist,observation.images.front,114
+HarikrishnaVydana/pick-place-redcube-3-cmaeras-complex-2-train,so_follower,126,observation.images.wrist,observation.images.side,253
+strainflow/SO-101_GR00T_4,so101_follower,40,observation.images.wrist,observation.images.front,261
+kamada-riku/so101_pick_toy_v15.1,so_follower,55,observation.images.wrist,observation.images.top,463
+DylM0nster22/record-test,so101_follower,154,observation.images.wrist,observation.images.side observation.images.top,143
+strzero/pick_and_place_pen_in_cup,so_follower,50,observation.images.wrist,observation.images.top,307
+lirislab/lego_pick_video,gello,71,observation.images.wrist_camera,observation.images.side_camera,233
+archerlinn/record-test,so101_follower,50,observation.images.wrist,observation.images.birdseye,93
+Embodied-AI-Capstone/so101_blue_brick_in_cup_real,so_follower,20,observation.images.wrist,observation.images.front,231
+AaronGeissingerSTU/so101_push_v1,so_follower,77,observation.images.wrist,observation.images.top,346
+dtsybrik/SO-100-ACT-cat,so_follower,20,observation.images.wrist,observation.images.front,160
+aHiroakiIshikawa/merged-so101-fold-towel-2camera-exact-stats,so_follower,216,observation.images.wrist,observation.images.top,299
+youto22/so101_new_task_02,so_follower,113,observation.images.wrist,observation.images.front,332
+luisomoreau/SO101_rubber_duck_picker,so_follower,103,observation.images.wrist,observation.images.Top,381
+0xNOY/so101_wn,so101_follower,133,observation.images.wrist,observation.images.top,366
+BobBobbson/so100_test_FIRST_DATA,so100,50,observation.images.wrist,observation.images.laptop,357
+RoboticsWithFra/so101_dropper_bowl_3pos4rot,so_follower,120,observation.images.wrist,observation.images.front,239
+ming326/gen3_pick,,35,observation.images.wrist_left,observation.images.third_people,220
+qlOoOlp/H12_inspire_pickCan,Unitree_H12_Inspire,150,observation.images.cam_wrist,observation.images.cam_high,371
+shreydan/so101_pick_place_2cam,so101,200,observation.images.wrist_cam,observation.images.top,216
+GoldenPeel/so101-block-stacking-clean,so_follower,50,observation.images.wrist,observation.images.top,295
+dharak22/so101-red-eraser,so_follower,180,observation.images.gripper,observation.images.side,309
+Olajuwondele/so101-record-test,so_follower,11,observation.images.wrist,observation.images.front,101
+Syntax-Terror-BV/omy_f3m_PickNPlaceDisndag1420,omy_f3m,50,observation.images.cam_wrist,observation.images.cam_top,367
+ArturFrost/so101-ball-box-20260611-1538_20260611_153827,so_follower,50,observation.images.wrist,observation.images.front,223
+Yufeng1216/so101_pick_place,so_follower,50,observation.images.wrist,observation.images.top,223
+traceray/record-test,so101_follower,50,observation.images.wrist,observation.images.front,202
+kian2020/record-test,so_follower,20,observation.images.wrist,observation.images.front,103
+abuod0/so101_vla_dataset_v21,so101_follower,20,observation.images.wrist,observation.images.top,268
+Emadodin/so101_pickplace_manual_extra_v1,so101,111,observation.images.wrist,observation.images.top,226
+VMuccio/picking_smolVLA,so_follower,60,observation.images.gripper,observation.images.top observation.images.front,258
+jpizarrom/lilkm-pick_cube_octo_qc_fql_newemb,,30,observation.images.wrist,observation.images.front,291
+vvrs/so101-pick-place,so_follower,110,observation.images.wrist,observation.images.side observation.images.overhead,240
+jdgxr9/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,266
+aaronsu11/so100_pick,so100,125,observation.images.wrist,observation.images.front,789
+euchxn/pick_strawberry_real2,omx_follower,30,observation.images.wrist,observation.images.front,213
+swanee22/so101_cube_fixed_20261209,so_follower,54,observation.images.wrist,observation.images.top,328
+Franc1sF/record-test,so101_follower,102,observation.images.left_wrist,observation.images.third_view,97
+lenniunist/record-test_1,so101_follower,7,observation.images.wrist,observation.images.front,89
+Yuzriha00/record-test,omx_follower,5,observation.images.wrist,observation.images.front,90
+theomishin/so101_fold_v1,so_follower,53,observation.images.wrist,observation.images.overhead,259
+pareshppp/so101_pick_place_v5,so_follower,67,observation.images.wrist,observation.images.top,274
+erikmchut/so101-vial-pick,so101_follower,81,observation.images.wrist,observation.images.external,239
+adungus/robo-pickplace-pp-v1,so100_follower,100,observation.images.gripper,observation.images.top,555
+Arururu12/lerobot_test2,ur5e_gello,7,observation.images.wrist,observation.images.front,95
+gijeanlab/record-test_all_pickplace,so_follower,8,observation.images.wrist,observation.images.overview,181
+chuckcode/record-test_20261031_173503,so_follower,5,observation.images.wrist,observation.images.top,96
+therarelab/medkit_bottle_pickplace_so100,so100_follower,140,observation.images.wrist,observation.images.overhead,201
+MeghanaM4/recordtest1,so101_follower,7,observation.images.wrist,observation.images.side observation.images.top,118
+addisonhammer/so101_pick_pink_cube,so101_follower,57,observation.images.wrist,observation.images.overhead observation.images.side,276
+potato000/record-test,so_follower,101,observation.images.wrist,observation.images.top,170
+A4596-GMAIL/so101_pick_toy_251215-1,so101_follower,10,observation.images.wrist,observation.images.side,216
+tachikoki/so101_pick_and_place_50,so101_follower,50,observation.images.wrist,observation.images.top observation.images.side,220
+Mekala02/so101_pick_place_variable_bin_2026-03-07,so101_follower_ros2,60,observation.images.wrist,observation.images.top,249
+jammin0319/so101_tape_to_box,so_follower,50,observation.images.wrist,observation.images.front,225
+d3d3shan/pick_block,so_follower,40,observation.images.wrist,observation.images.front,347
+ErfanRzt/so100_sort_cube,so_follower,142,observation.images.wrist,observation.images.front,208
+fbarbosa1/so101_embodied_tasks_v1,so_follower,100,observation.images.wrist,observation.images.top_down,296
+Parchnipp/record-test,so101_follower,51,observation.images.wrist,observation.images.front,145
+StrandsAgents/so101_arm1_fill_trim,so_follower,97,observation.images.wrist,observation.images.overhead,2989
+joosma/record-test4,so101_follower,15,observation.images.wrist,observation.images.top,124
+telkaffash/mycobot-pickplace-full,mycobot320,190,observation.images.wrist,observation.images.top observation.images.front,216
+lipsop/so101-block-in-bin-100ep,so101_follower,100,observation.images.wrist,observation.images.front,409
+infoslack/SO-101-ACT-big,so101_follower,80,observation.images.wrist,observation.images.front,272
+jinseonylee/SO101_PickAndPlace_Fruit,so101_follower,102,observation.images.wrist,observation.images.front,555
+Gurkinator/so100_pi0_pick_place,so100_follower,41,observation.images.wrist,observation.images.front,173
+ssafy-d101/pick_key_left__base__2cam__o1,so_follower,50,observation.images.wrist_left,observation.images.front,375
+c299m/so101-pen-in-box-v2,so101_follower,130,observation.images.wrist,observation.images.front,297
+Taka-Hashimoto/so101_glue_dataset,so101,51,observation.images.wrist,observation.images.laptop,466
+IndiaTechTeamSL2/blue-block-so101-50ep-swaped,so_follower,30,observation.images.wrist,observation.images.front,372
+HollyTan/so101_pick-place-v2.4_relative,so_follower,118,observation.images.wrist,observation.images.top observation.images.front,255
+madanto/so101-blue-right,so_follower,47,observation.images.wrist,observation.images.front,225
+poi69420/so101_red_screwdriver_to_yellow_container_extra_03_clean60,so_follower,136,observation.images.wrist,observation.images.top,230
+EdenYeager/so101-bolt-insert-hil,so_follower,150,observation.images.wrist,observation.images.front,1007
+lerobot-omx/omx_pick_place_orange_doll,omx_follower,50,observation.images.wrist,observation.images.top,251
+CrawlAiHuggingFace/multiplied_so101_test,so101,50,observation.images.wrist,observation.images.laptop,263
+yiju2/so100-cup-one-nesting-v1_20260728_190534,so_follower,40,observation.images.hand,observation.images.top,213
+knpt/so101_dr500_real_dagger_70,so101_follower,70,observation.images.wrist,observation.images.external,275
+ddduk/so101_pick_place_unified_success_v3,so_follower,128,observation.images.wrist,observation.images.top,254
+T1g3rGE/so100_pick_doll_2,so100_follower,35,observation.images.wrist,observation.images.high,164
+kjydb/lerobot_test_028,ps_a_03_500_client,100,observation.images.wrist,observation.images.front,83
+5hadytru/so101_bench_real,so101_follower,4367,observation.images.wrist,observation.images.overhead,1114
+subeenregmi/so101_redcube_basket_20261125_230155,so_follower,50,observation.images.wrist,observation.images.front,258
+jccj/so100_block_in_cup_at_home,so100_follower,48,observation.images.wrist_left,observation.images.top,210
+pfung/so100_test6G,so100,30,observation.images.cam_wrist,observation.images.cam_high,297
+Aaronng456/SO-101_ACT-recordtest,so101_follower,21,observation.images.wrist,observation.images.top,186
+kiteml2/so101-pickup-tray,so_follower,31,observation.images.gripper,observation.images.top,496
+targabor/so100_ducktape_3cam,so100_follower,50,observation.images.wrist,observation.images.top observation.images.front,300
+Pavitpaul/so101_peg_transfer_v2,so_follower,201,observation.images.wrist,observation.images.top,262
+chanwook/so101_boat_in_basket_20260610_200641,so_follower,50,observation.images.wrist,observation.images.top,522
+hi-space/SO-ARM101-PICK-BANANA,so_follower,58,observation.images.wrist,observation.images.front,443
+mariofromars/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,515
+kimy0420/record-test,omx_follower,31,observation.images.wrist,observation.images.front,87
+haru466/omx_f_pickup_redblock_in_joint_space_teleop5,omx_f,35,observation.images.hand_camera,observation.images.front_camera,266
+IKOBO/so101_red_cube_test003,so_follower,54,observation.images.wrist,observation.images.overhead,295
+maitereo/so100_bag_placement_20250426,so100,59,observation.images.gripper,observation.images.tabletop,342
+Serbronn/pick-tape-bowl,so100_follower,60,observation.images.wrist,observation.images.front,287
+maitf/record-test-16-fixed,so_follower,113,observation.images.wrist,observation.images.front,86
+BlackWhite123/so101_redball,so_follower,51,observation.images.wrist,observation.images.overhead,453
+wudixiaodingzai/record-test-30fps,so_follower,15,observation.images.wrist,observation.images.top,86
+XixinZhang/so101_yellow_flange,so_follower,120,observation.images.wrist,observation.images.front,293
+abdul004/so101_multi_task_v1,so101_follower,125,observation.images.wrist,observation.images.overhead,464
+YonduHF/trossen_pick_granola_bars_3cam_v7,trossen_ai_solo,41,observation.images.cam_wrist,observation.images.cam_high observation.images.cam_front,518
+TaeJun123123/so101_lego_drop_real_50,so_follower,50,observation.images.wrist,observation.images.front,256
+theshirley/record-test_20261118_160336,omx_follower,5,observation.images.wrist,observation.images.top,97
+tttonyalpha/so101_pick_cube_300_task1,so101_follower,302,observation.images.wrist,observation.images.top,228
+brcg3/so101_test,so101_follower,53,observation.images.wrist,observation.images.top,312
+tmhoanggg/so101-stack-cup,so_follower,56,observation.images.wrist,observation.images.front,225
+erh-hack-team-ale/so100_pick_cube_20261017_185713,so_follower,82,observation.images.wrist,observation.images.front,221
+ameimei/r_b_g_expt_3_pick_place_pnp,so101_follower,96,observation.images.wrist,observation.images.front,216
+anthonyhchan/record-test-5,so_follower,31,observation.images.wrist,observation.images.top,113
+dhwlsgur/so101_eraser_random_v4,so_follower,192,observation.images.wrist,observation.images.front,383
+s3y/pick-and-place,so101_follower,101,observation.images.gripper,observation.images.scene,224
+Kripi/so101-chess-king-moves-real,so_follower,261,observation.images.wrist,observation.images.overhead,370
+iamtony-ca/pick_and_place_omx_100,omx_follower,102,observation.images.wrist,observation.images.front,578

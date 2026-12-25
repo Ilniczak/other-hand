@@ -1,0 +1,100 @@
+dataset,by_eye,tool
+1ys1/handover-bottle-v2-A_20261112_153331,unclear,a camera that follows no arm
+ANRedlich/trossen_ai_stationary_test_08,left camera follows no arm,a camera that follows no arm
+AgrShubham/bimanual-pick-place-tape-extended_20260908_180550,unclear,right way round
+BobShan/double_folding_towel_v2.1,swapped,a camera that follows no arm
+Chalkk/so101_fold_towel_combined,unclear,right way round
+ETHRC/towelspring26,swapped,swapped
+ETHRC/towelspring26-cleaned,swapped,swapped
+ETHRC/yams-closed-carton-box-to-migros-basket-go2,left camera follows no arm,a camera that follows no arm
+FormicTech/rollout_yam-pi05-bars507-20k_20260730_110350,swapped,swapped
+FormicTech/rollout_yam-pi05-bars507-20k_20260730_111748,swapped,swapped
+Gongsta/koch-tshirt-folding-v2,right,right way round
+Harrysunshine/bimanual-sim-handover-v1,right,a camera that follows no arm
+Harrysunshine/nero-bimanual-sim-handover-v1,right,a camera that follows no arm
+HojinJung/aloha_stack_cube,right,right way round
+InterestingPopo/so100_bimanual_test,swapped,swapped
+J-joon/aloha_biplay_dataset,swapped,swapped
+KETI-IRRC/openarm_dualmanip_test04,swapped,swapped
+KS325/towel,left camera follows no arm,a camera that follows no arm
+Mimic-Robotics/bimanual_blue_block_handover_25,right,right way round
+Moncif/bi_so101_cam_60s_10fps_01,swapped,swapped
+NIATphysicalAI/openarm_marker_drawer_v2,unclear,right way round
+NONHUMAN-RESEARCH/tblock-all-piper-clean,right,right way round
+NilupulSIT/bimanual_so101_test_20261110_155731,unclear,right way round
+Peter-zieg-uga/kim_dual_arm_bolt_handoff_and_place_in_box,right,right way round
+RajatDandekar/eval_act_cloth_fold_10ep,swapped,swapped
+RajatDandekar/eval_so101_pi0_bimanual_napkin_fold,swapped,swapped
+RajatDandekar/so101_bimanual_box_pass,swapped,swapped
+RajatDandekar/so101_bimanual_napkin_fold,swapped,swapped
+RogersPyke/Agilex_Cobot_Magic_pour_water_into_cup_0,right,right way round
+TetraxCode/fold-towel-5,right,right way round
+TrossenRoboticsCommunity/aloha_stationary_logo_assembly,right camera follows no arm,a camera that follows no arm
+TrossenRoboticsCommunity/mobile-baseoff-tshirt-folding-lerobot-V3,right camera follows no arm,a camera that follows no arm
+TrossenRoboticsCommunity/trossen_ui_mobile_block_transfer_v2,swapped,swapped
+YieumYoon/recode-bimanual-red-block-basket-right-to-left,unclear,right way round
+Zekai-Chen/bi_so101_baseline_4cam,right,right way round
+aHiroakiIshikawa/fold_towel_test_12_20260623_191019,left camera follows no arm,a camera that follows no arm
+ac-pate/bimanual_blue_block_handover_16,right,right way round
+adityabhaskara/fold_cloth,swapped,swapped
+alan11111116/so100_bi_test,right camera follows no arm,a camera that follows no arm
+ankile/dexmg-two-arm-can-sort-random,swapped,swapped
+ankile/dexmg-two-arm-pouring,swapped,swapped
+ankile/dexmimic-two-arm-coffee,swapped,swapped
+axiboai/piper_laundry_calibrated_v2,right,right way round
+axiboai/piper_stacking_folding_v1,right,right way round
+chomeed/cable_handover_2_arm_only_success,unclear,right way round
+czc20033/piper_dual_act,swapped,swapped
+ethanCSL/robotwin_handover_block_lerobot_sim_aug_100_p04,right,right way round
+ethanCSL/robotwin_handover_block_lerobot_sim_aug_10_r17,right,right way round
+fanqi-robo/eval_insert_gear_in_gripper_molmoact2_yam_zeroshot,right,right way round
+funzin-jskim/hand_cream_handover_20260204_174513_1,left camera follows no arm,a camera that follows no arm
+funzin-jskim/pink_ring_handover_20260204_145955_1,left camera follows no arm,a camera that follows no arm
+gamzadole/omx_dual_cup_v1_261001,swapped,a camera that follows no arm
+gamzadole/omx_dual_opening_v1,unclear,a camera that follows no arm
+gardenerd/pick_and_place_tmp_dual,swapped,swapped
+geoffroysu/openarm_carrot_30s_v2,swapped,swapped
+geoffroysu/openarm_one_class_30s,swapped,swapped
+ggw12/folding,swapped,swapped
+ise-e/dual_so102_put_erasers_yellow,left camera follows no arm,a camera that follows no arm
+jasmine314342/picknplace-bimanual-360,right camera follows no arm,a camera that follows no arm
+kabilanKB/rebot_bimanual_stationery,right,right way round
+lerobot-data-collection/folding-154,right,right way round
+lmsforAI/so101_bimanual_beverage_powder_v1,unclear,a camera that follows no arm
+love3165303/so100_dual_pick2,swapped,swapped
+love3165303/so100_dual_pick3,swapped,swapped
+love3165303/so100_dual_pick4,swapped,swapped
+lyl472324464/aloha_static_battery,right,right way round
+marcossantosperesvw/trossen_ai_rubiks-cube-basket,right,right way round
+minhphd/pick-place-yam,right,right way round
+mjung11/nc_bi_piper_pp_grape_pot_depth_mj_A,right,right way round
+mjung11/nc_bi_piper_pp_pineapple_pot_sb_sj_A,right,right way round
+mrrl-emcnei/trossen_ai_mobile_bimanualPnH,left camera follows no arm,swapped
+nitred/bimanual-so-handover-cube_20260602_115417,right,right way round
+nitred/bimanual-so-stack-cube_20260616_162340,swapped,swapped
+omkarmayekar555/bimanual_so101_dataset,right,right way round
+pranavsaroha/so100_foldtowel_0505_01,swapped,swapped
+pranavsaroha/so100_foldtowel_0505_02,swapped,swapped
+pravsels/so101_bimanual_record_with_gate1,right,right way round
+rk000000/xlerobot-handkerchief-fold-20260903-v2-480,right,right way round
+robochad/bimanual-widowxai-handover-object-croissant-Ghallab,swapped,swapped
+robochad/bimanual-widowxai-handover-object-croissant-omda,swapped,swapped
+robochad/bimanual-widowxai-handover-object-pengfei,swapped,swapped
+robochad/bimanual-widowxai-handover-object-pengfei-hu,swapped,swapped
+robochad/bimanual-widowxai-handover-object-testv2,swapped,swapped
+samithva/bimanual_stack_cup_on_bowl_1,right,right way round
+sandhyavs/bimanual_table_clean,right,right way round
+saybeok03/full_folding,right,right way round
+stch-ai/2026Nov_diverse_s5_handover_marker,right,right way round
+the-sam-uel/bi-so101-fold-horizontal-style-1,right,right way round
+thesusian/bimanual_pens_drawer,right,right way round
+trossenai/pick_drop_act_3_combined,right,a camera that follows no arm
+videron/openarm_bimanual_shirt_folding_gen3_25_episodes_level2_1_20260903_165502,right,right way round
+wcode/so100_folded_handkerchief,swapped,swapped
+wolfL/bimanual_classifier,unclear,right way round
+xhaka3456/openarm_test2,swapped,swapped
+ykorkmaz/aloha_play_dataset_part_1,right,right way round
+yuto-urushima/openarm_pickplace_05061241_94,right,right way round
+yuto-urushima/openarm_pickplace_0506_0913,right,right way round
+yuychen/bimanual_cloth_fold_merged,swapped,a camera that follows no arm
+zachttang/cloth_double_fold,unclear,swapped

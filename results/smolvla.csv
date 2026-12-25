@@ -1,0 +1,122 @@
+dataset,moments,image2,image,on_the_arm,verdict
+HuggingFaceVLA/community_dataset_v1/00ri/so100_battery,8,14.985,1.355,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/00ri/so100_battery_bin_center,8,14.645,1.055,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/356c/so100_duck_reposition_1,8,4.3,1.0,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/356c/so100_nut_sort_1,8,4.875,1.105,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/AndrejOrsula/lerobot_double_ball_stacking_random,8,14.52,1.05,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/Bartm3/dice2,8,0.3,0.3,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Beegbrain/pick_lemon_and_drop_in_bowl,8,0.455,0.455,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Beegbrain/pick_place_green_block,8,0.3,0.3,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Beegbrain/sweep_tissue_cube,8,0.4,0.5,,cannot tell
+HuggingFaceVLA/community_dataset_v1/CSCSXX/pick_place_cube_1.18,8,0.555,0.75,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Chojins/chess_game_000_white_red,8,18.12,0.75,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/Chojins/chess_game_001_blue_stereo,8,0.75,40.545,observation.images.image,another camera is on the wrist
+HuggingFaceVLA/community_dataset_v1/Chojins/chess_game_001_red_stereo,8,0.8,31.36,observation.images.image,another camera is on the wrist
+HuggingFaceVLA/community_dataset_v1/Chojins/chess_game_009_white,8,31.135,0.51,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/DorayakiLin/so100_pick_charger_on_tissue,8,0.45,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/FeiYjf/new_GtoR,8,0.97,0.56,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Gano007/so100_medic,8,5.9,0.0,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/Ityl/so100_recording2,8,0.35,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Jiafei1224/so100_pa222per,8,0.15,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Jiangeng/so100_413,8,6.63,0.65,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/LemonadeDai/so100_coca,8,13.71,0.815,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/Loki0929/so100_duck,8,12.795,0.815,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/Mohamedal/put_banana,8,0.4,0.5,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Mwuqiu/so100_0408_muti,8,0.55,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/NONHUMAN-RESEARCH/SOARM100_TASK_VENDA,8,0.905,1.1,,cannot tell
+HuggingFaceVLA/community_dataset_v1/Odog16/so100_cube_drop_pick_v1,8,19.035,2.075,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/Odog16/so100_cube_stacking_v1,8,5.635,1.215,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/RasmusP/so100_Orange2Green,8,0.3,0.75,,cannot tell
+HuggingFaceVLA/community_dataset_v1/VoicAndrei/so100_banana_to_plate_only,8,0.5,0.705,,cannot tell
+HuggingFaceVLA/community_dataset_v1/ZGGZZG/so100_drop0,8,4.205,0.3,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/ad330/cubePlace,8,16.23,3.09,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/aimihat/so100_tape,8,26.7,0.855,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/aractingi/push_cube_offline_data,8,14.67,0.45,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/bensprenger/chess_game_001_blue_stereo,8,32.44,0.955,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/bensprenger/left_arm_yellow_brick_in_box_v0,8,7.385,0.4,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/bensprenger/left_arm_yellow_brick_in_box_with_purple_noise_v0,8,10.525,0.455,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/bensprenger/right_arm_p_brick_in_box_with_y_noise_v0,8,9.26,0.4,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/dragon-95/so100_sorting,8,0.55,0.35,,cannot tell
+HuggingFaceVLA/community_dataset_v1/dragon-95/so100_sorting_2,8,0.46,0.46,,cannot tell
+HuggingFaceVLA/community_dataset_v1/dragon-95/so100_sorting_3,8,0.505,0.3,,cannot tell
+HuggingFaceVLA/community_dataset_v1/frk2/so100large,8,12.965,0.915,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/frk2/so100largediffcam,8,4.855,0.555,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_color_0328,8,0.55,0.505,,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_dataline_0328,8,0.405,0.45,,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_dataline_20250331,8,0.4,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_push_20250328,8,0.8,0.805,,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_push_20250331,8,0.405,0.5,,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_toy_20250402,8,0.5,0.505,,cannot tell
+HuggingFaceVLA/community_dataset_v1/isadev/bougies3,8,0.305,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/jlesein/TestBoulon7,8,22.635,0.4,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/jpata/so100_pick_place_tangerine,8,0.85,0.9,,cannot tell
+HuggingFaceVLA/community_dataset_v1/koenvanwijk/orange50-1,8,0.7,0.355,,cannot tell
+HuggingFaceVLA/community_dataset_v1/koenvanwijk/orange50-variation-2,8,5.2,0.31,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/lirislab/close_top_drawer_teabox,8,0.5,0.5,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/fold_bottom_right,8,0.3,0.45,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/lemon_into_bowl,8,0.455,0.455,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/open_top_drawer_teabox,8,0.4,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/push_cup_target,8,0.4,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/put_banana_bowl,8,0.455,0.455,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/put_caps_into_teabox,8,0.455,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/put_coffee_cap_teabox,8,0.46,0.305,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/red_cube_into_blue_cube,8,0.35,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/red_cube_into_green_lego_block,8,0.35,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/sweep_tissue_cube,8,0.5,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/unfold_bottom_right,8,0.85,1.0,,cannot tell
+HuggingFaceVLA/community_dataset_v1/liuhuanjim013/so100_th,8,3.33,0.56,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/mikechambers/block_cup_14,8,0.35,0.2,,cannot tell
+HuggingFaceVLA/community_dataset_v1/nbaron99/so100_pick_and_place4,8,1.6,0.3,,cannot tell
+HuggingFaceVLA/community_dataset_v1/pandaRQ/pick_med_1,8,8.115,0.405,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/paszea/so100_lego,8,0.4,0.605,,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_lego_2cam,8,1.555,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_whale_2,8,1.17,0.875,,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_whale_3,8,0.355,0.5,,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_whale_4,8,0.4,0.605,,cannot tell
+HuggingFaceVLA/community_dataset_v1/pierfabre/chicken,8,15.2,0.35,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pierfabre/cow2,8,11.65,0.655,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pierfabre/horse,8,9.53,0.405,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pierfabre/pig2,8,14.975,0.35,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pierfabre/pig3,8,12.89,0.655,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pierfabre/rabbit,8,14.28,0.4,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pierfabre/sheep,8,15.53,0.3,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pietroom/actualeasytask,8,15.875,0.7,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pietroom/holdthis,8,21.095,1.01,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_carrot_2,8,1.035,0.655,,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_carrot_5,8,0.66,0.555,,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_legos4,8,0.45,0.75,,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_onelego2,8,0.65,0.65,,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_onelego3,8,0.605,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/left-arm-grasp-lego-brick,8,0.6,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/team-7-left-arm-grasp-motor,8,1.85,0.515,,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/team-7-right-arm-grasp-tape,8,10.265,0.4,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/roboticshack/team13-three-balls-stacking,8,10.52,0.6,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/roboticshack/team13-two-balls-stacking,8,26.065,0.955,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/roboticshack/team16-can-stacking,8,10.005,0.4,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/roboticshack/team16-water-pouring,8,10.9,0.31,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/roboticshack/team9-pick_chicken_place_plate,8,0.6,0.75,,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/team9-pick_cube_place_static_plate,8,0.55,0.7,,cannot tell
+HuggingFaceVLA/community_dataset_v1/samanthalhy/so100_herding_1,8,0.81,0.9,,cannot tell
+HuggingFaceVLA/community_dataset_v1/samsam0510/cube_reorientation_2,8,5.115,0.8,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/samsam0510/cube_reorientation_4,8,3.285,0.605,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/samsam0510/glove_reorientation_1,8,7.285,0.6,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/samsam0510/tooth_extraction_3,8,5.12,1.305,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/samsam0510/tooth_extraction_4,8,4.005,1.71,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/shreyasgite/so100_base_env,8,0.505,1.775,,cannot tell
+HuggingFaceVLA/community_dataset_v1/shreyasgite/so100_legocube_50,8,0.9,1.56,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/mond_1,8,0.3,0.35,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_3_17_2,8,0.3,0.3,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_3_17_5,8,0.3,0.305,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_main_2,8,0.3,0.25,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_main_3,8,0.3,0.2,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/suho_3_17_1,8,0.305,0.45,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/suho_3_17_3,8,0.35,0.455,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/suho_main_2,8,0.3,0.2,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sixpigs1/so100_pick_cube_in_box,8,0.55,0.405,,cannot tell
+HuggingFaceVLA/community_dataset_v1/sixpigs1/so100_stack_cube_error,8,0.5,0.3,,cannot tell
+HuggingFaceVLA/community_dataset_v1/therarelab/so100_pick_place_2,8,1.35,1.25,,cannot tell
+HuggingFaceVLA/community_dataset_v1/tkc79/so100_lego_box_1,8,12.22,0.35,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/tkc79/so100_lego_box_2,8,4.515,0.505,observation.images.image2,the name fits
+HuggingFaceVLA/community_dataset_v1/vladfatu/so100_above,8,0.6,0.4,,cannot tell
+HuggingFaceVLA/community_dataset_v1/vladfatu/so100_office,8,0.65,0.6,,cannot tell
+HuggingFaceVLA/community_dataset_v1/weiye11/so100_410_zwy,8,4.455,0.655,observation.images.image2,the name fits

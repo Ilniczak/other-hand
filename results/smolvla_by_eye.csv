@@ -1,0 +1,86 @@
+dataset,image2_by_eye,tool
+HuggingFaceVLA/community_dataset_v1/356c/so100_duck_reposition_1,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/356c/so100_nut_sort_1,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/Bartm3/dice2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Beegbrain/pick_lemon_and_drop_in_bowl,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Beegbrain/pick_place_green_block,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Beegbrain/sweep_tissue_cube,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/CSCSXX/pick_place_cube_1.18,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Chojins/chess_game_001_blue_stereo,a standing camera,another camera is on the wrist
+HuggingFaceVLA/community_dataset_v1/Chojins/chess_game_001_red_stereo,a standing camera,another camera is on the wrist
+HuggingFaceVLA/community_dataset_v1/DorayakiLin/so100_pick_charger_on_tissue,a standing camera that looks from above,cannot tell
+HuggingFaceVLA/community_dataset_v1/FeiYjf/new_GtoR,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Ityl/so100_recording2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Jiafei1224/so100_pa222per,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Mohamedal/put_banana,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/Mwuqiu/so100_0408_muti,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/NONHUMAN-RESEARCH/SOARM100_TASK_VENDA,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/RasmusP/so100_Orange2Green,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/VoicAndrei/so100_banana_to_plate_only,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/ZGGZZG/so100_drop0,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/dragon-95/so100_sorting,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/dragon-95/so100_sorting_2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/dragon-95/so100_sorting_3,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/frk2/so100large,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/frk2/so100largediffcam,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_color_0328,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_dataline_0328,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_dataline_20250331,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_push_20250328,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_push_20250331,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/ganker5/so100_toy_20250402,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/isadev/bougies3,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/jpata/so100_pick_place_tangerine,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/koenvanwijk/orange50-1,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/close_top_drawer_teabox,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/fold_bottom_right,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/lemon_into_bowl,a standing camera that looks from above,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/open_top_drawer_teabox,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/push_cup_target,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/put_banana_bowl,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/put_caps_into_teabox,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/put_coffee_cap_teabox,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/red_cube_into_blue_cube,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/red_cube_into_green_lego_block,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/sweep_tissue_cube,a standing camera that looks from above,cannot tell
+HuggingFaceVLA/community_dataset_v1/lirislab/unfold_bottom_right,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/liuhuanjim013/so100_th,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/mikechambers/block_cup_14,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/nbaron99/so100_pick_and_place4,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_lego,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_lego_2cam,the wrist camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_whale_2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_whale_3,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/paszea/so100_whale_4,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/pierfabre/horse,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/pietroom/actualeasytask,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_carrot_2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_carrot_5,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_legos4,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_onelego2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/pranavsaroha/so100_onelego3,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/left-arm-grasp-lego-brick,the wrist camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/team-7-left-arm-grasp-motor,the wrist camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/team9-pick_chicken_place_plate,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/roboticshack/team9-pick_cube_place_static_plate,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/samanthalhy/so100_herding_1,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/samsam0510/cube_reorientation_2,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/samsam0510/cube_reorientation_4,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/samsam0510/tooth_extraction_4,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/shreyasgite/so100_base_env,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/shreyasgite/so100_legocube_50,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/mond_1,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_3_17_2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_3_17_5,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_main_2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/sihyun_main_3,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/suho_3_17_1,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/suho_3_17_3,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sihyun77/suho_main_2,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sixpigs1/so100_pick_cube_in_box,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/sixpigs1/so100_stack_cube_error,a standing camera that looks from above,cannot tell
+HuggingFaceVLA/community_dataset_v1/therarelab/so100_pick_place_2,a standing camera that looks from above,cannot tell
+HuggingFaceVLA/community_dataset_v1/tkc79/so100_lego_box_2,the wrist camera,the name fits
+HuggingFaceVLA/community_dataset_v1/vladfatu/so100_above,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/vladfatu/so100_office,a standing camera,cannot tell
+HuggingFaceVLA/community_dataset_v1/weiye11/so100_410_zwy,the wrist camera,the name fits

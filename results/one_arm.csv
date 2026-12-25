@@ -1,0 +1,557 @@
+dataset,robot,episodes,wrist_camera,other_cameras,downloads,moments,wrist,stands,on_the_arm,verdict
+ZBKC6H4O2/so101_hil_serl_pick_and_lift_doll001,,30,observation.images.wrist,observation.images.front,219,8.0,5.275,2.57,observation.images.wrist,the name fits
+saber1209caoke/record-test0821,so101_follower,50,observation.images.hand,observation.images.front,205,8.0,0.3,8.005,observation.images.front,another camera is on the wrist
+fkmt/record-test_20261016_112602,so_follower,100,observation.images.wrist,observation.images.front,106,8.0,8.75,0.31,observation.images.wrist,the name fits
+zaringleb/pick_single_cube_so101_with_corrective_actions,so101_follower,181,observation.images.wrist,observation.images.top,226,8.0,7.315,1.055,observation.images.wrist,the name fits
+Mwuqiu/So100_Four_Tasks,so100,100,observation.images.wristview,observation.images.topview,337,8.0,6.36,0.6,observation.images.wristview,the name fits
+Biamterdex/record-test,so101_follower,42,observation.images.gripper_cam,observation.images.front,107,8.0,0.3,1.505,,cannot tell
+lilkm/pick_cube_franka_panda_30,,30,observation.images.wrist,observation.images.front,269,8.0,8.36,0.75,observation.images.wrist,the name fits
+Hawkinski/so101-teleop-vials-to-rack-real-supplemental,so101_follower,100,observation.images.wrist,observation.images.front,344,8.0,14.565,0.3,observation.images.wrist,the name fits
+hrhraj/so100_objects_v1,so100,10,observation.images.gripper,observation.images.laptop,221,8.0,8.19,0.96,observation.images.gripper,the name fits
+legion1581/sclab-so101-1,so101_follower,32,observation.images.wrist,observation.images.overhead,331,8.0,16.055,0.3,observation.images.wrist,the name fits
+ill337/so101-bin-lift-6cam-cylroom,so101_follower,540,observation.images.wrist,observation.images.front observation.images.top,392,8.0,1.005,0.3,,cannot tell
+aailabkaist/so101_coffee_subtask_2,so_follower,486,observation.images.wrist,observation.images.front,233,8.0,8.405,1.305,observation.images.wrist,the name fits
+xymit/record-test-video,so101_follower_dora,6,observation.images.image_wrist,observation.images.image_top observation.images.image_top_dep,111,8.0,26.31,0.3,observation.images.image_wrist,the name fits
+Rorschach4153/so101_60_new,so101,115,observation.images.wrist,observation.images.side observation.images.topdown,420,8.0,5.155,0.455,observation.images.wrist,the name fits
+benmayeux/telti_pick,xarm,1092,observation.images.wrist,observation.images.front,505,8.0,29.145,0.5,observation.images.wrist,the name fits
+lsalomme/so101-d1v1-cube-pick-place,so_follower,50,observation.images.wrist,observation.images.front,401,8.0,6.135,0.505,observation.images.wrist,the name fits
+kvnptl/so101-teleop-vials-to-rack-real,so101_follower,100,observation.images.wrist,observation.images.front,242,8.0,0.75,7.465,observation.images.front,another camera is on the wrist
+GuardWellFarm/record-test-ML-11-13.3,so101_follower,70,observation.images.wrist,observation.images.above observation.images.front,97,8.0,33.05,1.205,observation.images.wrist,the name fits
+jeongwanshin/cube_pick_and_place__cup_cube_20260828_182457,so_follower,1389,observation.images.wrist_cam,observation.images.top_cam,411,8.0,3.79,0.2,observation.images.wrist_cam,the name fits
+chenproject35/so101_pick_white_box_v2_20260714_182027,so_follower,60,observation.images.wrist,observation.images.front,324,8.0,1.965,0.6,,cannot tell
+NeilKim/so100-teleop-record-4,so100_follower,150,observation.images.hand,observation.images.top,318,8.0,10.44,0.75,observation.images.hand,the name fits
+shylee/so100_cube,so100,200,observation.images.WristCam,observation.images.FrontCam observation.images.TopCam,431,8.0,0.45,12.535,observation.images.TopCam,another camera is on the wrist
+cagataydev/so101-tic-tac-toe,so_follower,210,observation.images.wrist,observation.images.top,932,8.0,2.235,0.805,,cannot tell
+KyrieDai/so100_ushape_rollout_020000_20261219_014720_703227,so_follower,30,observation.images.wrist,observation.images.top,170,8.0,8.715,1.625,observation.images.wrist,the name fits
+edgarmoreau/pick_blue_pen_20260821_122739,so_follower,5,observation.images.wrist,observation.images.external,267,8.0,24.985,0.35,observation.images.wrist,the name fits
+zacapa/SO101_AVE_07,so101_follower,226,observation.images.wrist,observation.images.overhead,970,8.0,17.865,0.355,observation.images.wrist,the name fits
+k1seul/pick_two_in_order,trossen_ai_solo,99,observation.images.cam_wrist,observation.images.cam_high observation.images.cam_front,344,8.0,3.41,0.3,observation.images.cam_wrist,the name fits
+ryanpennings/so100_pegcrate_e1,so100,30,observation.images.wristcamera,observation.images.topcamera observation.images.sidecamera,238,8.0,9.5,0.56,observation.images.wristcamera,the name fits
+legalaspro/so101-pick-and-place-cube-lerobot-50hz,so101,51,observation.images.wrist,observation.images.top,239,8.0,22.635,0.4,observation.images.wrist,the name fits
+apayan/so100_key6,so100,50,observation.images.wrist,observation.images.top observation.images.front,321,8.0,31.23,7.84,observation.images.wrist,the name fits
+XvKuoMing/so101_chess,so101,6095,observation.images.wrist,observation.images.top,248,8.0,28.2,0.3,observation.images.wrist,the name fits
+jlamperez/record-test,so101_follower,59,observation.images.gripper,observation.images.top,106,8.0,14.255,1.05,observation.images.gripper,the name fits
+Rango96/lerobot-test,so_follower,100,observation.images.gripper,observation.images.top,110,8.0,0.355,10.71,observation.images.top,another camera is on the wrist
+zjandaman/record-test_20260618_150903,ur,10,observation.images.wrist,observation.images.side,97,8.0,2.755,0.305,,cannot tell
+rsundaraws/so101_arm1_fixedspot,so_follower,101,observation.images.wrist,observation.images.overhead,420,8.0,2.82,0.305,,cannot tell
+chans/quantgate-so101-coaster,so_follower,120,observation.images.wrist,observation.images.top,260,8.0,12.27,0.2,observation.images.wrist,the name fits
+FilippoGorini/vla_kinova_gen3_clutter_pick_place,kinova_gen3_6dof_2f85,500,observation.images.wrist,observation.images.external,439,8.0,1.76,0.3,,cannot tell
+lerobot-edinburgh-white-team/abacus_test,so101_follower,10,observation.images.wrist,observation.images.side,104,8.0,3.955,1.21,observation.images.wrist,the name fits
+tksuzuki/record-test-2_20260506_172513,so_follower,29,observation.images.wrist,observation.images.front,84,8.0,0.4,14.305,observation.images.front,another camera is on the wrist
+camilasfeijoo/record-test_lego_sort_set10000,so101_follower,50,observation.images.wrist,observation.images.front,135,8.0,31.94,1.405,observation.images.wrist,the name fits
+ricky0526/so101_pick_mouse_to_box_v1,so101_follower,60,observation.images.wrist,observation.images.side,266,8.0,0.25,4.21,observation.images.side,another camera is on the wrist
+Ekami/so100,,60,observation.images.wrist,observation.images.front,374,8.0,15.87,0.555,observation.images.wrist,the name fits
+PersonaAIDev/so101_test_0206,so101_follower,417,observation.images.wrist,observation.images.front,399,8.0,7.28,0.3,observation.images.wrist,the name fits
+FaLLOUTan/so101_test_merged,so101,30,observation.images.handeye,observation.images.side observation.images.topdown,232,8.0,19.355,0.655,observation.images.handeye,the name fits
+ofdkvo/so101_pickplace_v1,so_follower,22,observation.images.wrist,observation.images.front,217,8.0,14.88,0.805,observation.images.wrist,the name fits
+Gowshigan/pick-and-place-so101-150,so101_follower,151,observation.images.wrist,observation.images.front,251,8.0,18.235,1.18,observation.images.wrist,the name fits
+advanced-control/piper_pickup_mug_merged,,309,observation.images.camera_hand,observation.images.camera_top,222,8.0,6.7,1.15,observation.images.camera_hand,the name fits
+dpak0724/so101_tower_of_hanoi,so_follower,101,observation.images.wrist,observation.images.top observation.images.side,225,8.0,10.09,1.925,observation.images.wrist,the name fits
+CatGoesMeow/testing_lerobot_Jun17_1_20260617_115705,so_follower,5,observation.images.wrist,observation.images.overhead,93,8.0,0.35,0.25,,cannot tell
+aslowoldman/so101_paraflex_chip_in_cup_clean,so_follower,57,observation.images.wrist,observation.images.top,364,8.0,2.085,0.41,,cannot tell
+k030705/record-test_20261202_154655,so_follower,5,observation.images.wrist,observation.images.front,125,8.0,11.29,2.155,observation.images.wrist,the name fits
+puneetpanwar/so101-table_cleanup,so101_follower,50,observation.images.wrist,observation.images.front,231,8.0,42.325,1.865,observation.images.wrist,the name fits
+Chaenn/so101_cube_pick_place_0622,so_follower,102,observation.images.wrist,observation.images.top observation.images.side,271,8.0,11.16,1.15,observation.images.wrist,the name fits
+howest-duck-sorting/so101-duck-1210,so_follower,251,observation.images.wrist_cam,observation.images.top_cam observation.images.front_cam,249,8.0,15.945,0.4,observation.images.wrist_cam,the name fits
+shamitwell/dsouza-so101-data,so_follower,173,observation.images.wrist,observation.images.overhead,655,8.0,5.235,2.7,observation.images.wrist,the name fits
+liuhuanjim013/so100_th_1,so100,210,observation.images.hand,observation.images.top,565,8.0,2.845,0.7,,cannot tell
+aryanmadhavverma/so101-pick-place-between-boxes,so101,74,observation.images.wrist,observation.images.overhead,222,8.0,19.945,1.51,observation.images.wrist,the name fits
+beejee/so100-pencil-holder_20260726_171447,so_follower,50,observation.images.wrist,observation.images.top,255,8.0,8.555,0.355,observation.images.wrist,the name fits
+ys903/xarm6_pick_place_50_episodes_red_apple_v1,UFACTORY Robot,50,observation.images.wrist,observation.images.front,224,8.0,8.145,1.065,observation.images.wrist,the name fits
+bpzvk/so101_eraser_plate_real_20260912,so_follower,50,observation.images.wrist,observation.images.top_side,291,8.0,3.1,0.305,observation.images.wrist,the name fits
+aswinkumar99/LeRobot-SO101-task1-single-sponge-no-distractors-fixed-locations,so_follower,64,observation.images.wrist,observation.images.overhead,266,8.0,5.215,0.4,observation.images.wrist,the name fits
+kkurzweil/so100_v004,so100_follower,359,observation.images.wrist,observation.images.top,354,8.0,8.72,1.205,observation.images.wrist,the name fits
+love3165303/so100_pick_ball_colors1,so100,20,observation.images.left_wrist,observation.images.top,209,8.0,24.925,0.4,observation.images.left_wrist,the name fits
+tsangb34/robocolosseum-so101-soccer-red_bowl-40episodes,so_follower,40,observation.images.wrist,observation.images.front,506,8.0,6.245,0.5,observation.images.wrist,the name fits
+klvarshaa/so101_barcode_ep_v5,so_follower,72,observation.images.wrist,observation.images.top observation.images.side,456,8.0,14.485,0.5,observation.images.wrist,the name fits
+adimunot/so101_pick_yellow_block_in_bowl,so_follower,100,observation.images.wrist,observation.images.overhead,268,8.0,8.025,0.25,observation.images.wrist,the name fits
+luw84/so101_sfp_insertion,so_follower,111,observation.images.wrist,observation.images.side observation.images.side_nic,265,8.0,10.955,1.005,observation.images.wrist,the name fits
+T-K-233/koch_k1_pour_shot,koch_k1,80,observation.images.gripper,observation.images.top observation.images.side,678,8.0,16.835,0.815,observation.images.gripper,the name fits
+Dayanh/so101_cube_to_bowl_v2,so101_follower,45,observation.images.wrist,observation.images.front,289,8.0,14.785,0.4,observation.images.wrist,the name fits
+gloriaHM/so101-pi05-datacentric-v3,so101_follower,196,observation.images.eye_in_hand,observation.images.side,436,6.0,12.195,0.65,observation.images.eye_in_hand,the name fits
+Juro2008/so101_jenga_old_light,so_follower,30,observation.images.wrist,observation.images.top,296,8.0,8.83,0.205,observation.images.wrist,the name fits
+jmhf46/so101_push_v2,so_follower,60,observation.images.wrist,observation.images.top,898,8.0,0.3,12.705,observation.images.top,another camera is on the wrist
+ignite-dohyun/so101_red_cube_5cm_blue_square_v1,so_follower,70,observation.images.wrist,observation.images.top,286,8.0,3.465,1.0,observation.images.wrist,the name fits
+villekuosmanen/pick_coffee_capsule_merged,arx5,768,observation.images.wrist,observation.images.front,626,8.0,28.815,0.705,observation.images.wrist,the name fits
+ethanCSL/svla_koch_pick_n_place_vla_steering_height_test2_prompt,koch_follower,60,observation.images.wrist,observation.images.front observation.images.top,161,8.0,7.76,0.755,observation.images.wrist,the name fits
+mizutoukotori/pick_up_the_block_in_the_same_color_bowl,so101_follower,80,observation.images.wrist,observation.images.top,240,8.0,6.94,0.4,observation.images.wrist,the name fits
+Deviant65/so101_redcube_3new,so_follower,143,observation.images.wrist,observation.images.top,530,8.0,2.66,0.3,,cannot tell
+AutoRLBench/so101_busybox_push_green_button_rollouts_ood_20261125,so-101,1000,observation.images.wrist,observation.images.front observation.images.top,351,8.0,12.2,0.2,observation.images.wrist,the name fits
+criceldesign/zaku-record-test_v1_20260517_114314,zaku_robot,5,observation.images.wrist,observation.images.front,84,8.0,1.975,0.405,,cannot tell
+tobdeu/so100_black_cube_v2,so100_follower,50,observation.images.gripper,observation.images.top,258,8.0,1.215,0.55,,cannot tell
+gabrycina/so101-passing-pen,so101_follower,52,observation.images.wrist,observation.images.front,268,8.0,5.885,1.11,observation.images.wrist,the name fits
+yuz1wan/so100_fold_0227_2,so100,15,observation.images.wrist,observation.images.side,172,8.0,2.305,0.565,,cannot tell
+JunhyunKim/pick_and_place_white_cube,so100_follower,72,observation.images.wrist,observation.images.top observation.images.side,241,8.0,23.055,0.5,observation.images.wrist,the name fits
+ssuleiman/aqtobot_pick_place_box,so101_follower,101,observation.images.gripper,observation.images.top,275,8.0,1.36,1.11,,cannot tell
+konstantinZ/pickup-single-cotton,panda_follower,50,observation.images.wrist,observation.images.overhead observation.images.front,292,8.0,3.66,0.905,observation.images.wrist,the name fits
+RebelDot/single_so101_cubes_extended,so_follower,250,observation.images.wrist,observation.images.top,1630,8.0,5.415,0.555,observation.images.wrist,the name fits
+molnrb/so101_pick_buried_ball,so_follower,45,observation.images.wrist,observation.images.top,268,8.0,42.59,0.6,observation.images.wrist,the name fits
+alerest/so100_color_sort_split_20261017,so_follower,164,observation.images.wrist,observation.images.front,241,8.0,12.14,0.3,observation.images.wrist,the name fits
+HyeonseokE/SO101-teleop_distribute_chocolate_pie_each_plate_40epi,so_follower,40,observation.images.left_wrist,observation.images.top,378,8.0,5.225,0.85,observation.images.left_wrist,the name fits
+Congying1112/so100_place_blue_bottle_with_two_cameras2,so100,10,observation.images.onhand,observation.images.top,241,8.0,20.675,0.4,observation.images.onhand,the name fits
+RoboColosseum/so101-stack-cubes,so_follower,100,observation.images.wrist,observation.images.front,1358,8.0,14.72,0.3,observation.images.wrist,the name fits
+k1000dai/so101_pick_sushi_shinkansen,so101_follower,100,observation.images.wrist,observation.images.top,266,8.0,12.3,2.43,observation.images.wrist,the name fits
+vineetr196/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,261,8.0,8.47,5.705,,cannot tell
+liorbenhorin-nv/so101_vials_dr_randomized_grasp_250ep_20261008,so101_follower,250,observation.images.wrist,observation.images.external,278,8.0,3.78,0.305,observation.images.wrist,the name fits
+M3thRocks/so101_test2,so101,50,observation.images.wrist,observation.images.top observation.images.front,574,8.0,4.435,1.25,observation.images.wrist,the name fits
+sahilapage/so101_pick_block_bowl_20260718_211257,so_follower,50,observation.images.wrist,observation.images.external,225,8.0,14.315,2.055,observation.images.wrist,the name fits
+bklassen3434/so101_pick_object_20260713_221513,so_follower,90,observation.images.wrist,observation.images.overhead,212,8.0,27.435,0.5,observation.images.wrist,the name fits
+kasiv008/xarm-robotiq-toy_pick,u850,41,observation.images.wrist,observation.images.top,210,8.0,15.18,0.2,observation.images.wrist,the name fits
+IceVeryChill/record-test,so101_follower,49,observation.images.wrist,observation.images.side observation.images.top,101,8.0,1.31,42.5,observation.images.top,another camera is on the wrist
+espejelomar/so101-can-butler,so_follower,44,observation.images.wrist,observation.images.top,477,8.0,12.125,0.86,observation.images.wrist,the name fits
+Pinset/so101_pick_place_2cam_50_20261008_140403,so_follower,50,observation.images.hand,observation.images.top,214,8.0,32.775,0.4,observation.images.hand,the name fits
+taehunkim/so101_pick_cube,so_follower,50,observation.images.wrist,observation.images.top observation.images.front,243,8.0,6.485,17.82,,cannot tell
+shutingfan/record-test_20260618_014702,so_follower,20,observation.images.wrist,observation.images.top,91,8.0,21.355,0.3,observation.images.wrist,the name fits
+raccmattaa/record-test4,so101_follower,35,observation.images.wrist,observation.images.front,86,8.0,0.55,5.615,observation.images.front,another camera is on the wrist
+azaracla/so101_pick_3dprint,so101_follower,50,observation.images.wrist,observation.images.top,231,8.0,3.86,0.5,observation.images.wrist,the name fits
+tlpss/ur5e-pick-red-cube-joints,,103,observation.images.wrist_image,observation.images.scene_image,503,8.0,3.515,1.4,observation.images.wrist_image,the name fits
+Brocanteur/mascara_pick_cleaned,so_follower,48,observation.images.wrist,observation.images.top observation.images.side,215,8.0,30.85,0.525,observation.images.wrist,the name fits
+CoRL2026-CSI/SO101-StackBlock_Ours_100epi,so101_follower,100,observation.images.left_wrist,observation.images.top,337,8.0,3.03,0.405,observation.images.left_wrist,the name fits
+dreamdifferent/so101_bottle_lerobot_v2,so101,110,observation.images.wrist,observation.images.front,237,8.0,6.735,0.45,observation.images.wrist,the name fits
+geonmin-kim/rollout-SO101-IQ9-contirollout-groot-n17-mdrift-reset-vertapp-3color-mat2mat-20260901-0809,so_follower,31,observation.images.wrist,observation.images.top,314,8.0,16.155,0.8,observation.images.wrist,the name fits
+Barbatosu/record-test_20261120_182155,so_follower,100,observation.images.wrist,observation.images.front,110,8.0,31.225,0.3,observation.images.wrist,the name fits
+BrutalCaesar/phi_so101_cubes_cylinder_lang_v1,so_follower,120,observation.images.wrist,observation.images.front observation.images.top,280,8.0,2.555,0.46,,cannot tell
+ravediamond/so101-bowls-policy-rollouts,so_follower,69,observation.images.wrist_camera,observation.images.front_top_camera,433,8.0,6.915,0.4,observation.images.wrist_camera,the name fits
+bae-air-lab/G1_Dex3_PickVeggis_605ep,Unitree_G1_Dex3_23,605,observation.images.cam_right_wrist,observation.images.cam_left_high,1185,8.0,10.015,0.955,observation.images.cam_right_wrist,the name fits
+wcode/so100_test_4_20,so100,20,observation.images.hand,observation.images.top,225,8.0,32.3,3.835,observation.images.hand,the name fits
+Gongsta/koch-microcontroller-white-cup,koch_follower,40,observation.images.left_wrist,observation.images.top,113,8.0,11.43,0.3,observation.images.left_wrist,the name fits
+gimarchetti/so101-winnie-us5,so101_follower,53,observation.images.gripper,observation.images.top,289,8.0,19.815,0.3,observation.images.gripper,the name fits
+hjkso1406/so101-4tasks-100eps,so_follower,400,observation.images.wrist,observation.images.top,631,8.0,7.515,0.755,observation.images.wrist,the name fits
+ddfj34/record-test-20250904-test,so101_follower,50,observation.images.wrist,observation.images.top,169,8.0,5.93,0.755,observation.images.wrist,the name fits
+danaaubakirova/so100_task_4,so100,25,observation.images.wrist,observation.images.top,187,8.0,8.665,0.4,observation.images.wrist,the name fits
+TheBobTheBlob/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,273,8.0,14.62,6.055,observation.images.wrist,the name fits
+liyitenga/so100_pick_dabaitu1,so100,35,observation.images.gripper,observation.images.top,261,8.0,4.315,0.7,observation.images.gripper,the name fits
+witsense-ai/so101_longhorizon,so101,694,observation.images.wrist,observation.images.top,262,8.0,2.925,0.255,,cannot tell
+anondownloader/so101_push_v2,so_follower,60,observation.images.wrist,observation.images.top,308,8.0,33.17,7.86,observation.images.wrist,the name fits
+r2owb0/so101-DS1,so101_follower,51,observation.images.wrist,observation.images.top,224,8.0,12.285,0.35,observation.images.wrist,the name fits
+Ved4nt/so101_place_retry,so101,68,observation.images.wrist,observation.images.scene,228,8.0,6.57,0.555,observation.images.wrist,the name fits
+Raakshass/so100_shape_sorting,so_follower,61,observation.images.cam_wrist,observation.images.cam_high,218,8.0,17.61,0.515,observation.images.cam_wrist,the name fits
+jasontchan/emg-pick-place-yellow-block,so101_follower,51,observation.images.gripper,observation.images.front,304,8.0,21.64,0.755,observation.images.gripper,the name fits
+triton7777/so100_dataset_mix,so100,65,observation.images.gripper,observation.images.top,271,8.0,20.89,1.06,observation.images.gripper,the name fits
+genformai/record-test,so101_follower,54,observation.images.wrist,observation.images.front,100,8.0,2.01,1.305,,cannot tell
+jiy0ung/record-test_20260608_180046,so_follower,5,observation.images.wrist,observation.images.top,100,8.0,17.89,0.355,observation.images.wrist,the name fits
+fatdove/so101-cube-pinkbowl_20260930_232713,so_follower,50,observation.images.wrist,observation.images.front,230,8.0,3.26,0.46,observation.images.wrist,the name fits
+OG7407/so101_cube_bins,so_follower,100,observation.images.wrist,observation.images.top,244,8.0,35.73,0.6,observation.images.wrist,the name fits
+Tron-Hayato/record-test_20260828_105027,so_follower,9,observation.images.wrist,observation.images.front,92,8.0,3.67,0.45,observation.images.wrist,the name fits
+LeoTKM/record-test_20260621_132657,so_follower,70,observation.images.wrist,observation.images.front,90,8.0,17.59,0.8,observation.images.wrist,the name fits
+nikodembartnik/so101_pencil_holder_3,so_follower,100,observation.images.wrist,observation.images.top,398,8.0,8.47,0.75,observation.images.wrist,the name fits
+Zekai-Chen/so101_pi05_pick_place_3cam,so_follower,300,observation.images.wrist,observation.images.top observation.images.side,395,8.0,7.98,0.305,observation.images.wrist,the name fits
+UD77/latchbench-so101-v1,so101_follower,600,observation.images.wrist,observation.images.front,273,8.0,7.29,0.93,observation.images.wrist,the name fits
+BrianMIR1/so101_wristcam_dataset_v2,so_follower,80,observation.images.wrist,observation.images.top,253,8.0,7.08,0.46,observation.images.wrist,the name fits
+fbeltrao/so101_unplug_cable_2,so101,30,observation.images.wrist,observation.images.front,350,8.0,15.175,0.3,observation.images.wrist,the name fits
+Hale-Sage/record-test,koch_follower,581,observation.images.wrist,observation.images.front,194,8.0,9.335,0.4,observation.images.wrist,the name fits
+Levijoo/record-test-v2,so101_follower,50,observation.images.wrist,observation.images.top,102,8.0,12.04,4.115,observation.images.wrist,the name fits
+nisiwaki/lerobot-test_r,so101_follower,20,observation.images.wrist,observation.images.front,127,8.0,10.0,0.255,observation.images.wrist,the name fits
+slowturtle99/so100_pick_place_blocks,so100,50,observation.images.wrist,observation.images.top,487,8.0,5.675,0.805,observation.images.wrist,the name fits
+coport-uni/FR5_pick_red_colored_marker_to_box,fairino_follower,100,observation.images.hand,observation.images.top_left observation.images.top_right,214,8.0,14.12,0.3,observation.images.hand,the name fits
+szfforever/so101_60hz,so101,5,observation.images.wrist,observation.images.side observation.images.topdown,235,8.0,3.09,0.55,observation.images.wrist,the name fits
+kdark007/record-test_20261216_104738,so_follower,5,observation.images.wrist,observation.images.top,140,8.0,0.805,0.3,,cannot tell
+hwanghwijun/so101lap_t2,so101_follower,50,observation.images.wrist,observation.images.front,224,8.0,12.125,0.4,observation.images.wrist,the name fits
+trigrip/record-test_all_pickplace,so_follower,8,observation.images.wrist,observation.images.overview,200,8.0,5.105,1.31,observation.images.wrist,the name fits
+yangxinye/real_so101_record_v1,so_follower,90,observation.images.cam_hand,observation.images.cam_front observation.images.cam_side,361,8.0,7.45,0.61,observation.images.cam_hand,the name fits
+Malattar99/record-test4,so101_follower,50,observation.images.wrist,observation.images.front,90,8.0,0.45,0.7,,cannot tell
+Sengankou/so101_fold_towel,so101_follower,180,observation.images.wrist,observation.images.top_left observation.images.top_right,425,8.0,12.02,0.4,observation.images.wrist,the name fits
+aaron-ser/so101-dice-pickup-dataset,so101_follower,70,observation.images.gripper,observation.images.above,317,8.0,2.615,0.35,,cannot tell
+LightwheelAI/so101-pick-pen,so101_follower,61,observation.images.wrist,observation.images.front,465,8.0,19.52,1.16,observation.images.wrist,the name fits
+Youngermaster/so100_medicamentos,so_follower,200,observation.images.wrist,observation.images.top,261,8.0,14.435,0.45,observation.images.wrist,the name fits
+kagachi2018/so101_pick_red_pink_ball,so_follower,240,observation.images.wrist,observation.images.front,567,8.0,8.925,0.3,observation.images.wrist,the name fits
+BlankHead/PickPlace_staticMarker,so_follower,76,observation.images.wrist,observation.images.side,236,8.0,27.47,1.065,observation.images.wrist,the name fits
+DataLabHell/so100_stack_cubes_4cam_20260904_113909,so_follower,100,observation.images.gripper,observation.images.right_side observation.images.front observation.images.left_side,261,8.0,1.055,0.6,,cannot tell
+kinghanse/pick_salad,so101_follower,150,observation.images.wrist,observation.images.top,472,8.0,4.165,7.66,,cannot tell
+audreyrose/record-test-11-6.2,so101_follower,5,observation.images.wrist,observation.images.front observation.images.above,96,8.0,29.735,1.055,observation.images.wrist,the name fits
+Umang-Bansal/so101_pickbox_vr,so_follower,60,observation.images.wrist,observation.images.front,219,8.0,4.03,0.4,observation.images.wrist,the name fits
+GreenIsGood/pick_scan_and_place_warehouse_boxes_05_06_01_smthng,mycobot320,178,observation.images.wrist,observation.images.top_web,452,8.0,3.36,17.975,,cannot tell
+gabhinav001/so101_tape_clean,so_follower,50,observation.images.wrist,observation.images.front,245,8.0,9.885,0.5,observation.images.wrist,the name fits
+Kimz1/so100-teleop-record-0827-4,so100_follower,25,observation.images.hand,observation.images.top,225,8.0,1.81,0.3,,cannot tell
+NeuramateSUSU/so101_penholder_demo_v2,so101_follower,30,observation.images.wrist,observation.images.front,303,8.0,13.325,1.2,observation.images.wrist,the name fits
+lerobot/svla_so100_pickplace,so100,50,observation.images.wrist,observation.images.top,6629,8.0,4.81,0.4,observation.images.wrist,the name fits
+xzxg/svla_so100_pickplace,so100,50,observation.images.wrist,observation.images.top,164,8.0,4.81,0.4,observation.images.wrist,the name fits
+nbaron99/record-test_pink_sponge5,so100_follower,50,observation.images.wrist,observation.images.top,188,8.0,2.415,1.7,,cannot tell
+jtz18/pick_up_duck_so101,so101_follower,20,observation.images.wrist,observation.images.front,287,8.0,15.175,0.705,observation.images.wrist,the name fits
+haoxiangpeng/record-test_20260804_132029,so_follower,77,observation.images.wrist,observation.images.top,100,8.0,5.315,0.6,observation.images.wrist,the name fits
+matthias88/record-test-50-opt,so101_follower,50,observation.images.wrist,observation.images.top,85,8.0,14.47,0.6,observation.images.wrist,the name fits
+alimerido/rollout_so101-real-pi05-50ep-3k_20261129_114744,so_follower,5,observation.images.wrist,observation.images.top,236,8.0,10.005,0.4,observation.images.wrist,the name fits
+wangxun1010/record-test_20261202_155341,so_follower,5,observation.images.wrist,observation.images.top,158,8.0,9.085,1.05,observation.images.wrist,the name fits
+nevertmr/so101_cup_bluecircle_1task_var,so_follower,20,observation.images.wrist,observation.images.front,244,8.0,9.87,1.3,observation.images.wrist,the name fits
+Jiamo0912/so101-stack-bowls,so_follower,100,observation.images.wrist,observation.images.front,297,8.0,15.31,0.95,observation.images.wrist,the name fits
+whosricky/so101-megamix-v1,so101_follower,400,observation.images.gripper,observation.images.top observation.images.front,416,8.0,5.18,0.2,observation.images.gripper,the name fits
+SalZa2004/so101_insert_actuator_into_camera_mount,so-101,60,observation.images.wrist,observation.images.top observation.images.top_depth,238,8.0,6.485,4.01,observation.images.wrist,the name fits
+andy309/so100_0311_1152,so100,52,observation.images.wrist_right,observation.images.top,364,8.0,4.915,0.455,observation.images.wrist_right,the name fits
+kiteml/so101-v3-tray-pick-place,so_follower,66,observation.images.gripper,observation.images.top,218,8.0,7.885,0.85,observation.images.gripper,the name fits
+Priyakarna/SO101-GreyEraser-PickPlace,so_follower,961,observation.images.wrist,observation.images.overhead,286,8.0,10.21,0.405,observation.images.wrist,the name fits
+KTH03/so101_pickplace,so101_follower,40,observation.images.wrist,observation.images.top,227,8.0,4.305,0.85,observation.images.wrist,the name fits
+Beilinghamburger/so100_200,so100_follower,200,observation.images.wrist,observation.images.front,270,8.0,11.555,0.65,observation.images.wrist,the name fits
+robosta-tr04/so101_pick_place,so_follower,10,observation.images.wrist,observation.images.front,210,8.0,7.93,0.45,observation.images.wrist,the name fits
+asukaworld30/record-test_20260630_100404,so_follower,30,observation.images.wrist,observation.images.front,142,8.0,5.375,2.925,observation.images.wrist,the name fits
+Twu31/so101_hand_blue_napkin,so101_follower,101,observation.images.handeye,observation.images.front,927,8.0,13.225,0.5,observation.images.handeye,the name fits
+muyiyunzi/so100_double_cam_max6_0917,so100_follower,59,observation.images.wrist,observation.images.front,188,8.0,6.375,0.355,observation.images.wrist,the name fits
+joadv/so101-test,so101_follower,50,observation.images.wrist,observation.images.top,282,8.0,9.415,1.065,observation.images.wrist,the name fits
+jachansantiago/pick_can_place_plate_150_trimmed,piper,150,observation.images.wrist,observation.images.front,247,8.0,14.415,0.655,observation.images.wrist,the name fits
+sammy-labs/brickbot_so101_wall,so_follower,300,observation.images.wrist,observation.images.front,320,8.0,9.41,0.505,observation.images.wrist,the name fits
+ngustj/rollout_pen_pick_place_hil_20260917_134525,so_follower,151,observation.images.wrist,observation.images.top,240,8.0,7.585,1.1,observation.images.wrist,the name fits
+eetudigi/record-test_20261104_175931,so_follower,50,observation.images.wrist,observation.images.top,105,8.0,4.34,0.86,observation.images.wrist,the name fits
+dhruv1672/so101-peg-test-M7-recovery-frozen-encoder,so101_follower,90,observation.images.wrist,observation.images.overhead,328,8.0,2.77,0.255,,cannot tell
+Louis1283/so101-cup-pyramid,so_follower,50,observation.images.wrist,observation.images.front,444,8.0,2.54,0.8,,cannot tell
+swapnilpaul/so101_cube_pickplace_pilot_20261120_174602,so_follower,50,observation.images.handeye,observation.images.front,386,8.0,2.955,1.605,,cannot tell
+Sri-Varshini/so101_clean_spilled_liquid_60ep,so_follower,67,observation.images.wrist,observation.images.top,468,8.0,0.4,5.205,observation.images.top,another camera is on the wrist
+yadan0418/pushCube_so101,so101_follower,50,observation.images.wrist,observation.images.top,263,8.0,8.38,0.91,observation.images.wrist,the name fits
+frk2/so100largediffcam,so100,50,observation.images.wrist,observation.images.top,294,8.0,4.855,0.555,observation.images.wrist,the name fits
+Mau124/record-test-4_20260726_185059,so_follower,100,observation.images.wrist,observation.images.top,92,8.0,4.235,0.3,observation.images.wrist,the name fits
+r1c0fede/pick_red_object_and_place_in_cup_20261203_170831,so_follower,40,observation.images.wrist,observation.images.top,268,8.0,1.505,0.51,,cannot tell
+Cache-SCA/SO101-teleop_stack_RGBblock_on_bluedish_100epi_more,so_follower,100,observation.images.left_wrist,observation.images.top,571,8.0,16.66,0.905,observation.images.left_wrist,the name fits
+zzzlamb/so100_test2_clean,so_follower,640,observation.images.hand,observation.images.top,183,8.0,4.605,0.87,observation.images.hand,the name fits
+Stands99/so101_pickplacepen_box_v1,so_follower,75,observation.images.wrist,observation.images.top,594,8.0,9.87,0.45,observation.images.wrist,the name fits
+haruki-abe/record-test4,so101_follower,10,observation.images.wrist,observation.images.front,113,8.0,7.65,1.165,observation.images.wrist,the name fits
+ricorprecio/so101_pick_place_block_100episodes,so_follower,100,observation.images.wrist,observation.images.overhead,325,8.0,28.605,0.35,observation.images.wrist,the name fits
+neverlish/record-test-20261104-1,omx_follower,20,observation.images.wrist,observation.images.front,95,8.0,24.255,1.26,observation.images.wrist,the name fits
+Nicoticoni/so101_cupstack_v1,so101_follower,60,observation.images.wrist,observation.images.top,454,8.0,11.825,3.55,observation.images.wrist,the name fits
+ranjith3567/pick_place_yellow_block_20261022_200540,so_follower,52,observation.images.Wrist,observation.images.Top observation.images.Side,270,8.0,0.0,0.255,,cannot tell
+YiyangHuang/record-test,so101_follower,15,observation.images.hand,observation.images.front,110,8.0,4.1,1.46,observation.images.hand,the name fits
+IMsubin/omx_f_pick_place_fruit,omx_f,74,observation.images.wrist_cam,observation.images.top_cam,240,8.0,21.725,2.755,observation.images.wrist_cam,the name fits
+chen4803/pick_place_0422,so_follower,103,observation.images.wrist,observation.images.front,218,8.0,7.81,0.3,observation.images.wrist,the name fits
+freeticket/so101_pick_place_20260926_121448,so_follower,50,observation.images.wrist,observation.images.overhead,213,8.0,5.135,0.5,observation.images.wrist,the name fits
+tonifuc3m/so101-three-cams-v0-id-stratified,so_follower,125,observation.images.wrist,observation.images.top observation.images.front,248,8.0,5.25,0.805,observation.images.wrist,the name fits
+LeRobot-worldwide-hackathon/331-Garlic_getters-so100_garlic,so100,50,observation.images.wrist_camera,observation.images.overhead_camera,355,8.0,7.69,0.3,observation.images.wrist_camera,the name fits
+JiabinQ/so101_pick_place,so101_follower,50,observation.images.wrist,observation.images.front,266,8.0,12.06,0.3,observation.images.wrist,the name fits
+DorayakiLin/yzw_so100_stack_cube_to_test_gr00t_wrist_v2,so100,100,observation.images.wrist,observation.images.above,219,8.0,0.3,1.915,,cannot tell
+yamilama/record-test17,so101_follower,10,observation.images.wrist,observation.images.top,84,8.0,12.72,0.76,observation.images.wrist,the name fits
+IlyaGusev/so101_pick_gum,so_follower,155,observation.images.wrist,observation.images.overhead,1456,8.0,13.34,0.4,observation.images.wrist,the name fits
+ilab-kanti-gl/so101_gray_cube_box_2cam,so_follower,50,observation.images.wrist,observation.images.top,227,8.0,10.005,0.86,observation.images.wrist,the name fits
+Femurdev/record-test,so101_follower,22,observation.images.wrist,observation.images.side observation.images.top,128,8.0,25.16,1.05,observation.images.wrist,the name fits
+LiDong2002/so100_pickplace0420,so_follower,100,observation.images.wrist,observation.images.front,161,8.0,8.23,1.12,observation.images.wrist,the name fits
+SurajChess/so101_dataset_tape1,so101_follower,250,observation.images.wrist,observation.images.front,345,8.0,4.67,0.3,observation.images.wrist,the name fits
+777im/so101_pick_plug_insert_v5_v6,so_follower,72,observation.images.wrist,observation.images.top,310,8.0,8.835,1.1,observation.images.wrist,the name fits
+michellelxliu/pick-blue-usb-dagger2,so101_follower,92,observation.images.wrist,observation.images.scene,270,6.0,1.005,0.55,,cannot tell
+attilczuk/2025.08.09_record-test1,so101_follower,9,observation.images.wrist,observation.images.top,86,8.0,6.88,0.4,observation.images.wrist,the name fits
+zchn/so101_green_grip_DG44,so_follower,1651,observation.images.handeye,observation.images.front,267,8.0,0.4,0.4,,cannot tell
+chocolat-nya/record_test100_2,so101_follower,107,observation.images.wrist,observation.images.front,159,8.0,0.4,1.66,,cannot tell
+AS-Robotics/Pick-and-Place-dataset_so100_pickplace,so100_follower,130,observation.images.wrist,observation.images.top,226,8.0,0.955,0.405,,cannot tell
+LINGAGN/record-test,so100_follower,103,observation.images.wrist,observation.images.front,193,8.0,1.365,11.475,observation.images.front,another camera is on the wrist
+a9sl1/record-test_20260521_132402,so_follower,5,observation.images.wrist,observation.images.front,94,8.0,4.54,0.3,observation.images.wrist,the name fits
+khanhnd61/so101-multi-task,so_follower,60,observation.images.wrist,observation.images.front,507,8.0,8.27,1.015,observation.images.wrist,the name fits
+AkashKarnatak/pick-n-place-multi,so101_follower,140,observation.images.wrist,observation.images.top,209,8.0,10.035,1.005,observation.images.wrist,the name fits
+idilow/so101_pickplace_red_bottle_20260605_095433,so_follower,50,observation.images.wrist,observation.images.top,266,8.0,11.34,0.75,observation.images.wrist,the name fits
+edgarcancinoe/soarm101_pickplace_orange_060e_tw_closed,so100_follower,60,observation.images.wrist,observation.images.top,257,8.0,3.51,0.355,observation.images.wrist,the name fits
+AdithyaRajendran/so101_grab_brain_t2,so101_follower,239,observation.images.wrist,observation.images.front,299,8.0,17.775,0.7,observation.images.wrist,the name fits
+snjzz38/so101_grab_ball_D40-R2-P_20261004_161317,so_follower,80,observation.images.wrist,observation.images.front,235,8.0,9.075,0.55,observation.images.wrist,the name fits
+av120/record-test-2-cameras-111-new,so_follower,68,observation.images.wrist,observation.images.top,111,8.0,2.4,0.555,,cannot tell
+Aiden82/so101_record_test_260114,so101_follower,5,observation.images.wrist,observation.images.front,98,8.0,10.78,0.45,observation.images.wrist,the name fits
+pranavsaroha/so100_medicine_0605,so100,40,observation.images.left_wrist,observation.images.overhead observation.images.side_camera,363,8.0,13.775,0.855,observation.images.left_wrist,the name fits
+yg-dev/v2_record_test,koch_follower,6,observation.images.wrist,observation.images.top,94,8.0,13.555,0.905,observation.images.wrist,the name fits
+b-o-r-u/record-test_20261207_163327,so_follower,5,observation.images.wrist,observation.images.side,105,8.0,6.265,0.205,observation.images.wrist,the name fits
+Schrunk/so101_actuate_tea_dispenser_20261110_163202,so_follower,50,observation.images.wrist,observation.images.top,264,8.0,4.85,0.4,observation.images.wrist,the name fits
+Taisanson/record-test,so_follower,56,observation.images.wrist,observation.images.front,106,8.0,8.75,0.4,observation.images.wrist,the name fits
+vraiRobotLab/so101-mm-blue-cube-blue-box-cartesian-2026-07-30,so101,150,observation.images.wrist,observation.images.top,317,8.0,6.145,1.255,observation.images.wrist,the name fits
+radioKale/so100_cr_pick_06_20260609_121925,so_follower,50,observation.images.wristCam,observation.images.topCam,165,8.0,7.275,3.105,observation.images.wristCam,the name fits
+CyanMask/record-test_20261211_121855,so_follower,18,observation.images.wrist,observation.images.top,157,8.0,13.54,1.2,observation.images.wrist,the name fits
+autbotix/record-test_20260803_202938,so_follower,5,observation.images.wrist,observation.images.front,92,8.0,9.0,0.3,observation.images.wrist,the name fits
+youliangtan/so101-table-cleanup,so101_follower,80,observation.images.wrist,observation.images.front,1641,8.0,12.36,1.3,observation.images.wrist,the name fits
+Xiaoyan97/red_ball_pickplace,so100_follower,43,observation.images.gripper,observation.images.front,308,8.0,10.415,0.405,observation.images.gripper,the name fits
+rimshidali/so101_gamepad_task,so_follower,44,observation.images.wrist,observation.images.overhead,424,8.0,3.515,0.5,observation.images.wrist,the name fits
+ayazhan/pen_pickup_20261108_174043,so_follower,88,observation.images.wrist,observation.images.front,292,8.0,8.06,0.7,observation.images.wrist,the name fits
+BobShan/pick_merge_v2.1,FRarm,283,observation.images.left_wrist,observation.images.top,351,8.0,2.715,0.3,,cannot tell
+pargup/so100_blue_bottle,so100_follower,43,observation.images.wrist,observation.images.overhead,176,8.0,0.55,8.27,observation.images.overhead,another camera is on the wrist
+henrique-ferrolho/so100_test,so100,50,observation.images.camera_wrist,observation.images.camera_overhead,215,8.0,4.06,0.71,observation.images.camera_wrist,the name fits
+NotAyushXD/so101-arm-pickupbowl50episodes_correctedlight,so_follower,50,observation.images.wrist,observation.images.front,210,8.0,5.525,0.955,observation.images.wrist,the name fits
+Tacoin/so101_pick_place_50,so_follower,216,observation.images.wrist,observation.images.front observation.images.top,494,8.0,7.64,0.31,observation.images.wrist,the name fits
+vbeskrovnov/so101-pick-white-sensor-v3,so_follower,111,observation.images.wrist,observation.images.top,291,8.0,23.875,22.33,,cannot tell
+weiwei0808/record-test2,so100_follower,51,observation.images.gripper,observation.images.side,204,8.0,10.88,0.45,observation.images.gripper,the name fits
+sreak1089/pen_pickup_dataset_sreak,so101_follower,127,observation.images.wrist,observation.images.front,323,8.0,13.495,0.25,observation.images.wrist,the name fits
+GustavoDLRA/record-test-kitchen-sorting-bicam4,so_follower,500,observation.images.wrist,observation.images.front,146,8.0,8.615,0.3,observation.images.wrist,the name fits
+GreenAvocado92/so100_pickplace_30,so100,30,observation.images.wrist,observation.images.side,179,8.0,5.315,0.61,observation.images.wrist,the name fits
+fport/tic-tac-toe-so101-x-round1,so_follower,46,observation.images.wrist,observation.images.top,402,8.0,14.77,0.4,observation.images.wrist,the name fits
+samuelajala01/so101-red-cube-pick-27,so_follower,27,observation.images.wrist,observation.images.front,270,8.0,5.015,0.1,observation.images.wrist,the name fits
+Kamna0321/so101_persepsi_robot_20260625_194723,so_follower,50,observation.images.wrist,observation.images.front,221,8.0,13.37,0.655,observation.images.wrist,the name fits
+tomozooooon/so101_visual_prompt_left_100ep,so_follower,100,observation.images.wrist,observation.images.front,244,8.0,21.37,1.2,observation.images.wrist,the name fits
+kimz1121/UR5e_ros2_moveit_servo_pick_apple_2025_08_11_12_11_02,ur5e_moveit_servo,40,observation.images.wrist,observation.images.side observation.images.top,347,8.0,1.76,0.3,,cannot tell
+hinlole/lerobot_test1,nexarm_follower,20,observation.images.wrist,observation.images.top,82,8.0,10.705,1.15,observation.images.wrist,the name fits
+radiuson/record-test-red,so101_follower,25,observation.images.wrist,observation.images.top,107,8.0,6.565,1.56,observation.images.wrist,the name fits
+Ellison9527/so101_pick_ball_145_recomputed_stats,so_follower,145,observation.images.wrist,observation.images.top,228,8.0,18.0,0.65,observation.images.wrist,the name fits
+seogenis/augmented_so101_test,so101,50,observation.images.wrist,observation.images.laptop,280,8.0,19.985,0.955,observation.images.wrist,the name fits
+ryotayagi/so101-gear-assembly-test0619_1,so101_follower,100,observation.images.wrist,observation.images.side,366,8.0,4.875,0.3,observation.images.wrist,the name fits
+BrunoM42/shelf_picking_resized,gello,276,observation.images.wrist_camera,observation.images.side_1_camera observation.images.side_2_camera,350,8.0,18.475,2.255,observation.images.wrist_camera,the name fits
+wkal/so101_home_pick,so101_follower,80,observation.images.wrist,observation.images.front,213,8.0,4.725,0.505,observation.images.wrist,the name fits
+YutaMiura/tp_tray_pick_place,so101_follower,50,observation.images.hand,observation.images.front,218,8.0,14.155,0.3,observation.images.hand,the name fits
+aivanni/so101-puzzle-v6,so_follower,58,observation.images.wrist,observation.images.front,301,8.0,2.28,0.4,,cannot tell
+amais23/so101_cube_pouring,so_follower,100,observation.images.wrist,observation.images.front,285,8.0,13.955,0.4,observation.images.wrist,the name fits
+Leo3215/lerobot_smolvla_test_dataset_a,so_follower,52,observation.images.wrist,observation.images.front,86,8.0,0.6,20.895,observation.images.front,another camera is on the wrist
+joelsung/so101_orange_pickplace,so101_follower,40,observation.images.wrist,observation.images.top,221,8.0,6.625,1.05,observation.images.wrist,the name fits
+Mark-Teeratorn/record-test-snack2_20260701_221026,so_follower,50,observation.images.wrist,observation.images.top,112,8.0,6.025,0.65,observation.images.wrist,the name fits
+jackdzk/pick_place_charger_soarm101-2cam,so_follower,175,observation.images.wrist,observation.images.top,292,8.0,16.5,0.755,observation.images.wrist,the name fits
+brouthen/so101_pick_striped_all,so_follower,314,observation.images.wrist,observation.images.top,233,8.0,15.155,1.255,observation.images.wrist,the name fits
+zwonzis/xarm7-pick-orange-ball,xarm7,56,observation.images.wrist,observation.images.side,555,8.0,5.61,0.35,observation.images.wrist,the name fits
+MoeOver/record-test5,bxi_arm,17,observation.images.wrist_camera,observation.images.overhead_camera,84,8.0,11.815,0.155,observation.images.wrist_camera,the name fits
+cpoisson/so101_drop_on_block,so_follower,52,observation.images.wrist,observation.images.front,329,8.0,11.095,0.4,observation.images.wrist,the name fits
+shilpitha-03/so101_cube_in_box,so_follower,50,observation.images.wrist,observation.images.front,282,8.0,1.915,0.505,,cannot tell
+anvayajmera/pick_up_put_down_v6,so101_follower,39,observation.images.wrist,observation.images.side observation.images.top,262,8.0,1.5,33.79,observation.images.side,another camera is on the wrist
+shawntan72/pick_and_place_pill_bottle_1,so100,50,observation.images.gripper,observation.images.overhead,406,8.0,7.99,0.5,observation.images.gripper,the name fits
+ducido/probe-push-drop-SO101-pick-and-place-211106,so_follower,5,observation.images.wrist,observation.images.top observation.images.top_depth,220,8.0,3.155,0.5,observation.images.wrist,the name fits
+hangwu/koch_pick_terminal,koch,85,observation.images.wrist,observation.images.top observation.images.side,710,8.0,6.275,0.5,observation.images.wrist,the name fits
+Loki0929/so100_lan,so100,800,observation.images.wrist,observation.images.laptop observation.images.third,1229,8.0,10.125,0.855,observation.images.wrist,the name fits
+BaDuc/so101_ground_L1_official,so_follower,120,observation.images.wrist,observation.images.external,263,8.0,3.15,0.5,observation.images.wrist,the name fits
+zsoo0o/so101_color_cup_3task,so_follower,96,observation.images.wrist,observation.images.top,413,8.0,23.675,1.755,observation.images.wrist,the name fits
+Ishaan-codes11/pick_place_glass_cup_combo11_20261207_20261208_224323,so_follower,50,observation.images.wrist,observation.images.front,259,8.0,13.07,0.65,observation.images.wrist,the name fits
+psg777/so100test1,so101,5,observation.images.gripper,observation.images.bird,173,8.0,14.82,0.4,observation.images.gripper,the name fits
+arminfg/so101-pick-cube,so_follower,83,observation.images.wrist,observation.images.front,247,8.0,32.185,0.655,observation.images.wrist,the name fits
+Jacob-Brokloff/so101_pen_in_box,so_follower,51,observation.images.wrist,observation.images.top,291,8.0,23.17,1.26,observation.images.wrist,the name fits
+lamborghini3030/so101_testG,so_follower,24,observation.images.gripper,observation.images.front,299,8.0,10.515,0.555,observation.images.gripper,the name fits
+anvilbot-patrickhhh/SO101_PickAndPlace_3cams,so101_follower,50,observation.images.wrist,observation.images.front observation.images.top,434,8.0,2.5,0.455,,cannot tell
+siyavash/so101_test,so101,50,observation.images.wrist,observation.images.laptop,399,8.0,19.985,0.955,observation.images.wrist,the name fits
+vladimirmodylevskii/so100_pickplace_v1,so_follower,91,observation.images.wrist,observation.images.side,171,8.0,12.49,3.29,observation.images.wrist,the name fits
+osonic/record-test,so_follower,5,observation.images.wrist,observation.images.front,84,8.0,7.365,1.305,observation.images.wrist,the name fits
+wantobcm/so101_box2bowl,so101_follower,162,observation.images.wrist,observation.images.front,415,8.0,15.415,0.35,observation.images.wrist,the name fits
+YamatoJ21/record-test,so101_follower,5,observation.images.wrist,observation.images.front,123,8.0,11.58,0.3,observation.images.wrist,the name fits
+EverNorif/so101-table-cleanup,so101_follower,82,observation.images.wrist,observation.images.front,242,8.0,32.28,0.905,observation.images.wrist,the name fits
+SJun99/pick_and_place_260624_logic,so_follower,100,observation.images.wrist,observation.images.top,235,8.0,18.59,0.85,observation.images.wrist,the name fits
+digas99/so101_screwdriver_box,so_follower,520,observation.images.wrist,observation.images.top,225,8.0,7.99,0.61,observation.images.wrist,the name fits
+shane1027/record-test,so101_follower,10,observation.images.wrist,observation.images.top,96,8.0,5.555,0.455,observation.images.wrist,the name fits
+wego-hansu/piper_tele_pick_cars_033_F,piper_follower,39,observation.images.hand,observation.images.top,231,8.0,20.88,0.65,observation.images.hand,the name fits
+weiye11/so100_410_zwy,so100,101,observation.images.wrist_left,observation.images.top,202,8.0,4.455,0.655,observation.images.wrist_left,the name fits
+PranavClustreX/so101_barcode_scanner_v1.2,so_follower,61,observation.images.wrist,observation.images.top,273,8.0,7.215,0.3,observation.images.wrist,the name fits
+lenawngr/pick-place_leader-in-frame,so_follower,90,observation.images.gripper,observation.images.top,226,8.0,20.55,0.35,observation.images.gripper,the name fits
+yanshi-robotics/so101-snack-sorting-v2-train-pi05,so_follower,96,observation.images.wrist,observation.images.top,360,8.0,21.795,0.805,observation.images.wrist,the name fits
+jellyho/droid_merged_skills_picking,Franka,301,observation.images.wrist_left,observation.images.side_view_1_left,230,8.0,13.28,0.65,observation.images.wrist_left,the name fits
+giovipeg/record-test,so101_follower,39,observation.images.wrist,observation.images.front observation.images.top,207,8.0,13.08,15.945,,cannot tell
+superiorcave/record-test,so101_follower,25,observation.images.wrist,observation.images.side observation.images.top,86,8.0,1.05,18.055,observation.images.top,another camera is on the wrist
+avea-robotics/so101_chess_pick_place_cont,so101_follower,13,observation.images.wrist,observation.images.top,275,8.0,5.465,0.3,observation.images.wrist,the name fits
+boyangs235/so100-Pick-Place_dataset_Put-square-in-bowl,so100,105,observation.images.gripper,observation.images.top,671,8.0,5.91,1.015,observation.images.gripper,the name fits
+amber2713/record-test_plus,so101_follower,32,observation.images.wrist,observation.images.front,86,8.0,19.58,0.905,observation.images.wrist,the name fits
+denys1912/so101_cube_in_box_v2_20260803_193625,so_follower,260,observation.images.wrist,observation.images.top,370,8.0,3.69,0.605,observation.images.wrist,the name fits
+ylxfda/record-test,so101_follower,20,observation.images.wrist,observation.images.top,102,8.0,23.035,8.355,observation.images.wrist,the name fits
+dmowns/so101_pick_place_items,so_follower,423,observation.images.wrist,observation.images.front,531,8.0,4.355,0.3,observation.images.wrist,the name fits
+26L/pick_and_place_pumpkin_04,omx_follower,35,observation.images.wrist,observation.images.front,371,8.0,0.65,8.765,observation.images.front,another camera is on the wrist
+jstar2/record-test,so101_follower,31,observation.images.wrist,observation.images.front,177,8.0,4.85,1.005,observation.images.wrist,the name fits
+shubham4413/erh_so101,so_follower,300,observation.images.wrist,observation.images.scene,490,8.0,2.31,0.3,,cannot tell
+Mashrafi163/so101_stressball_bowl_20261127_184008,so_follower,10,observation.images.wrist,observation.images.top observation.images.side,226,8.0,19.525,1.105,observation.images.wrist,the name fits
+pbvr/so101_test003,so101,150,observation.images.handeye,observation.images.side observation.images.topdown,254,8.0,20.76,0.3,observation.images.handeye,the name fits
+io-intelligence/so101_stack_cups,so_follower,660,observation.images.wrist,observation.images.front observation.images.top,622,8.0,5.745,0.75,observation.images.wrist,the name fits
+Shizhec/xarm6_pick_toy_to_bowl_joint_v3,UFACTORY Robot,75,observation.images.wrist,observation.images.front,290,8.0,4.075,0.31,observation.images.wrist,the name fits
+WY1007/so101_cube_green_v1_20261204_003922,so_follower,50,observation.images.wrist,observation.images.top,343,8.0,5.255,2.82,observation.images.wrist,the name fits
+Mario12355/nexarm_chess_v2_so101,nexarm_follower,90,observation.images.wrist,observation.images.scene,453,8.0,48.805,1.01,observation.images.wrist,the name fits
+Pix4Geeks/so101_v1,so101,10,observation.images.wrist,observation.images.top,229,8.0,21.79,0.4,observation.images.wrist,the name fits
+dnn1002/so101_pickup_3_cameras_20260716_161918,so_follower,82,observation.images.gripper,observation.images.top observation.images.side,323,8.0,2.52,0.55,,cannot tell
+jackcbrown89/so-arm101-spoon-pick-and-place-v2,so_follower,66,observation.images.wrist,observation.images.top observation.images.side,311,8.0,10.87,0.71,observation.images.wrist,the name fits
+knight7024/pick_and_place_hair_roll_final,so_follower,60,observation.images.wrist,observation.images.top,239,8.0,7.205,0.9,observation.images.wrist,the name fits
+SieloRobotics/rebot_pick_place,rebot_b601_follower,512,observation.images.wrist,observation.images.top,312,8.0,13.155,0.505,observation.images.wrist,the name fits
+aShunSasaki/so101_pp_stationery_5obj_lightbox,so_follower,416,observation.images.wrist,observation.images.top,422,8.0,3.3,0.555,observation.images.wrist,the name fits
+Elvinky/pick_green_block_into_box,so_follower,102,observation.images.right_wrist,observation.images.right_front,216,8.0,10.72,0.355,observation.images.right_wrist,the name fits
+luchuanming/record-test,so_follower,24,observation.images.wrist,observation.images.front,161,8.0,7.945,0.655,observation.images.wrist,the name fits
+wata244/record-test_20261127_113856,so_follower,5,observation.images.wrist,observation.images.top,156,8.0,3.445,0.405,observation.images.wrist,the name fits
+mwhnh10/pick_two_cube_dataset,so_follower,151,observation.images.wrist,observation.images.side,421,8.0,1.805,0.7,,cannot tell
+RyutaroMurayama/record-test,so101_follower,10,observation.images.wrist,observation.images.overhead,138,8.0,2.875,0.51,,cannot tell
+sudori0127/rollout_smolvla_pick-cube2_20261126_145828,so_follower,10,observation.images.wrist,observation.images.overhead,270,8.0,6.835,1.355,observation.images.wrist,the name fits
+bendca61/so101-surface-transfer-v1,so101_physical_wrapped,54,observation.images.cam_wrist,observation.images.cam_high observation.images.cam_high_depth observation.images.cam_high_depth_vis,303,8.0,5.95,4.12,,cannot tell
+stepdc/record-test,so101_follower,50,observation.images.wrist,observation.images.top,260,8.0,22.53,1.05,observation.images.wrist,the name fits
+maeste/record-test2_20260521_092512,so_follower,50,observation.images.wrist,observation.images.front,86,8.0,23.995,1.15,observation.images.wrist,the name fits
+shenjianliang/so101_tower,so101,192,observation.images.wrist,observation.images.front,548,8.0,18.945,2.065,observation.images.wrist,the name fits
+Kishgard/fleximu_so101_pickup,so_follower,203,observation.images.wrist,observation.images.front,310,8.0,21.37,0.905,observation.images.wrist,the name fits
+hugsuz/pick_and_place_20261110_115155,omx_follower,9,observation.images.wrist,observation.images.top,283,8.0,16.985,1.105,observation.images.wrist,the name fits
+miketangmk/so101_table_sort_v3,so_follower,115,observation.images.wrist,observation.images.front,282,8.0,3.115,0.3,observation.images.wrist,the name fits
+fleford/record_test_11_2mrg4,so101_follower,420,observation.images.wrist,observation.images.top,92,8.0,17.32,0.45,observation.images.wrist,the name fits
+cchenalds17/so101_sra_hri_tasks_2cam,so101_follower,48,observation.images.wrist,observation.images.front,221,8.0,4.475,1.605,observation.images.wrist,the name fits
+jonathm126/so101_pick_pen,so101_follower,76,observation.images.wrist_cam,observation.images.top_cam,214,8.0,9.49,0.6,observation.images.wrist_cam,the name fits
+MaxT90/so101-pick-place,so_follower,50,observation.images.wrist,observation.images.overhead,212,8.0,4.7,0.65,observation.images.wrist,the name fits
+HIT-Robotics/Pick_and_Place_20261109_120057,ur5e,63,observation.images.wrist_cam,observation.images.top_cam,265,8.0,11.81,1.2,observation.images.wrist_cam,the name fits
+zeuzei/pick_place_so101_battery_sort_9v_aa_330eps,so_follower,330,observation.images.wrist,observation.images.top,218,8.0,5.215,0.4,observation.images.wrist,the name fits
+maximellerbach/so101-fineart-mixed-v1,so_follower,4000,observation.images.wrist,observation.images.front,404,8.0,5.66,0.0,observation.images.wrist,the name fits
+satyamtud/so101_cube_pick_act_20260928_214631,so_follower,50,observation.images.wrist,observation.images.top,251,8.0,0.785,16.04,observation.images.top,another camera is on the wrist
+shattori/so101_pick_place_thor,so_follower,100,observation.images.wrist,observation.images.overhead,212,8.0,7.175,1.01,observation.images.wrist,the name fits
+xphirobotics/rollout_so101-pi05-black-blue-cubes,so_follower,20,observation.images.gripper,observation.images.front,442,8.0,9.155,0.2,observation.images.gripper,the name fits
+yusuflee22/tape_measure_pick_place,so_follower,117,observation.images.wrist,observation.images.overhead,249,8.0,8.345,0.7,observation.images.wrist,the name fits
+karimnihal/so101-pen-cup,so101_follower,25,observation.images.wrist,observation.images.front,224,8.0,5.725,0.25,observation.images.wrist,the name fits
+Magikidtustin/record-test_20261206_173953,so_follower,5,observation.images.wrist,observation.images.top,136,8.0,25.575,2.96,observation.images.wrist,the name fits
+Delcastillo8/so101_cube_to_tray,so_follower,50,observation.images.wrist,observation.images.overhead,265,8.0,9.845,0.5,observation.images.wrist,the name fits
+xsatvik/picknplace_vegetables_pan_new_11,so100_follower,47,observation.images.gripper,observation.images.front observation.images.top,235,8.0,5.53,0.305,observation.images.gripper,the name fits
+superhutudan/lerobot_test_5,,30,observation.images.camera_wrist_right,observation.images.camera_high,110,8.0,3.865,3.865,,cannot tell
+acleary/vega_pick_and_place_wristcam,vega_1p_follower,200,observation.images.right_wrist_camera,observation.images.base_front_camera,211,8.0,1.45,1.58,,cannot tell
+1q2w3er1234/pick_and_place_block,ur3,50,observation.images.hand_camera,observation.images.top_camera,327,8.0,24.71,0.915,observation.images.hand_camera,the name fits
+furuya02/so101-duck-pickplace-v21,so101_follower,50,observation.images.wrist,observation.images.front,327,8.0,8.395,1.215,observation.images.wrist,the name fits
+LeeAfe/so101-megamix-v1,so101_follower,400,observation.images.gripper,observation.images.top observation.images.front,234,8.0,5.18,0.2,observation.images.gripper,the name fits
+lichtphyz/so101_block_to_bin_v3,so_follower,125,observation.images.wrist,observation.images.front,310,8.0,12.565,1.1,observation.images.wrist,the name fits
+sohxms/so101_real_pickplace_2cam_v1_final,so_follower,51,observation.images.wrist,observation.images.scene,277,8.0,3.215,0.4,observation.images.wrist,the name fits
+OtterBanana/pickup-ball_003,so101_follower,60,observation.images.wrist,observation.images.front observation.images.top,290,8.0,3.455,0.5,observation.images.wrist,the name fits
+eundong123/so101,so_follower,180,observation.images.wrist,observation.images.top,230,8.0,0.71,15.945,observation.images.top,another camera is on the wrist
+chunbae27/pick-cube-rainbow-v2,so_follower,121,observation.images.wrist,observation.images.front,248,8.0,20.185,1.58,observation.images.wrist,the name fits
+liamlau/svla_so100_sorting,so100,52,observation.images.wrist,observation.images.top,257,8.0,9.625,0.4,observation.images.wrist,the name fits
+jlitch/so100multicam3,so100,25,observation.images.wrist,observation.images.overview2,174,8.0,13.57,0.655,observation.images.wrist,the name fits
+Yanis7777/so100_duck,so100,50,observation.images.wrist_camera,observation.images.overhead_camera,452,8.0,5.16,1.11,observation.images.wrist_camera,the name fits
+Dev-devadath/so101-chess-pick-raw,so_follower,271,observation.images.wrist,observation.images.top,436,8.0,7.375,1.155,observation.images.wrist,the name fits
+hungdo2401/gym_hil_pickplace_bin_keyboard,,50,observation.images.wrist,observation.images.front,255,8.0,5.2,0.7,observation.images.wrist,the name fits
+sreetz-nv/so101_teleop_vials_rack_left_real_50,so101_follower,49,observation.images.wrist,observation.images.front,255,8.0,7.025,0.755,observation.images.wrist,the name fits
+VoicAndrei/so100_cubes_three_cameras,so100,150,observation.images.wrist,observation.images.top,297,8.0,32.81,0.555,observation.images.wrist,the name fits
+robosta-tr03/so101_pick_place,so_follower,10,observation.images.wrist,observation.images.front,224,8.0,1.84,1.56,,cannot tell
+MSSerg/so101-figure-shape-placement-v1,so101,300,observation.images.wrist,observation.images.top,223,,,,,not readable: ValueError
+bowenszhu/rebot-b601-t1-pick-place,rebot_b601_rs_px6d_w2l,50,observation.images.wrist,observation.images.scene,250,8.0,6.355,1.155,observation.images.wrist,the name fits
+TangyKiwi/record-test,so101_follower,50,observation.images.wrist,observation.images.top observation.images.front,238,8.0,19.425,0.805,observation.images.wrist,the name fits
+Mariaceleste12/so101_pickplace_v4,so_follower,167,observation.images.wrist,observation.images.front,266,8.0,5.57,0.3,observation.images.wrist,the name fits
+ebulochkin/bv_so101,so101_follower,792,observation.images.wrist,observation.images.top,475,8.0,1.055,1.05,,cannot tell
+BUasY3Phospo/candy_pick,so100,155,observation.images.wrist,observation.images.top,352,8.0,14.69,0.455,observation.images.wrist,the name fits
+RoMALab/so101_stacking_without_orange_blue,so101_follower,251,observation.images.wrist,observation.images.front,259,8.0,6.605,0.3,observation.images.wrist,the name fits
+adrrrobo/rollout_Pick_and_Place_20260517_134015_20260518_201724,so_follower,31,observation.images.wrist,observation.images.front,432,8.0,20.275,2.825,observation.images.wrist,the name fits
+uuysi/record-so101-test4,so101_follower,10,observation.images.handeye,observation.images.front,170,8.0,0.6,13.575,observation.images.front,another camera is on the wrist
+Miical/record-test-2,so_follower,10,observation.images.wrist,observation.images.top,90,5.0,29.23,3.21,observation.images.wrist,the name fits
+rgarreta/so100_dataset1,so100_with_koch,30,observation.images.wrist,observation.images.front,246,8.0,4.235,7.66,,cannot tell
+sadhana1818/record-test,so_follower,50,observation.images.wrist,observation.images.front,85,8.0,36.55,0.91,observation.images.wrist,the name fits
+cieclr/record-test,omx_follower,20,observation.images.wrist,observation.images.front,137,8.0,15.56,1.45,observation.images.wrist,the name fits
+younghwan-chae/so101-v2,so101_follower,95,observation.images.hand,observation.images.top,269,8.0,4.015,0.955,observation.images.hand,the name fits
+kmg0620/so101_bomb_pick_place_v1,so_follower,103,observation.images.wrist,observation.images.overhead,564,8.0,2.16,14.025,observation.images.overhead,another camera is on the wrist
+1nF0rmed/pick_up_and_drop_cube,so101_follower,55,observation.images.wrist,observation.images.top,298,8.0,9.09,0.8,observation.images.wrist,the name fits
+anzelesnik/svla_so100_pickplace,so100,50,observation.images.wrist,observation.images.top,161,8.0,4.81,0.4,observation.images.wrist,the name fits
+LinhanWang/koch_low_box_red_cap_train,koch_follower,50,observation.images.wrist,observation.images.front,169,8.0,6.54,0.6,observation.images.wrist,the name fits
+goodoil/so100_pickplace,so_follower,20,observation.images.wrist,observation.images.top,157,8.0,7.755,1.46,observation.images.wrist,the name fits
+jenyao/so101-pick-place-dataset,so101_follower,30,observation.images.handeye,observation.images.front,210,8.0,3.51,0.86,observation.images.handeye,the name fits
+pavannanjunda333/so101_pi05_black_blue_cubes,so_follower,100,observation.images.gripper,observation.images.front,240,8.0,9.675,0.3,observation.images.gripper,the name fits
+tenkau/record-test,so101_follower,184,observation.images.wrist,observation.images.laptop,114,8.0,9.605,0.66,observation.images.wrist,the name fits
+vednot25t/so100_test,so100,56,observation.images.hand,observation.images.laptop,182,8.0,31.42,0.81,observation.images.hand,the name fits
+Juhee0123/lerobot-record-test1_20260508_174008,omx_follower,5,observation.images.wrist,observation.images.top,70,8.0,0.2,0.2,,cannot tell
+easonjcc/so100_test-05,so100,30,observation.images.hand,observation.images.front-L observation.images.front-R,401,8.0,6.69,0.605,observation.images.hand,the name fits
+edouardfoussier/so101_pick_red_ball,so_follower,78,observation.images.wrist,observation.images.front,266,8.0,0.3,24.88,observation.images.front,another camera is on the wrist
+Jinn686/record-test,so_follower,50,observation.images.wrist,observation.images.front,89,8.0,13.41,2.09,observation.images.wrist,the name fits
+Sah1lMane/so101_pick_three,so_follower,93,observation.images.wrist,observation.images.top,613,8.0,7.19,3.205,observation.images.wrist,the name fits
+GeoGebra2/so101-lego-colors-v3,so_follower,801,observation.images.wrist_left,observation.images.desk_view,425,8.0,8.53,2.31,observation.images.wrist_left,the name fits
+allday-technology/shawn-pickup2,trossen_ai_stationary,51,observation.images.cam_left_wrist,observation.images.cam_high,284,8.0,8.845,0.3,observation.images.cam_left_wrist,the name fits
+TheRealDickens/so101_pick_place_70,so101_follower,70,observation.images.wrist,observation.images.front,211,8.0,36.4,0.3,observation.images.wrist,the name fits
+htrbao/lerobot-RoboMME-PickXtimes,panda,100,observation.images.wrist_camera_rgb,observation.images.front_camera_rgb,224,8.0,5.705,0.4,observation.images.wrist_camera_rgb,the name fits
+Kazu1232/record-so101-B_warp50,so101_follower,50,observation.images.wrist,observation.images.front,249,8.0,23.165,3.085,observation.images.wrist,the name fits
+dop0/koch_pick_terminal,koch,50,observation.images.wrist,observation.images.side observation.images.top,745,8.0,7.69,0.4,observation.images.wrist,the name fits
+monshinawatra/so101-put-sachet-dataset,so_follower,90,observation.images.wrist,observation.images.front,224,8.0,25.525,0.555,observation.images.wrist,the name fits
+polrolnik2/so101_candy,so_follower,200,observation.images.wrist,observation.images.top,313,8.0,5.71,0.8,observation.images.wrist,the name fits
+philippeapra/so100_cube_bowl_20261126_232602,so_follower,70,observation.images.wrist,observation.images.front,407,8.0,4.24,1.055,observation.images.wrist,the name fits
+cueng/so101_demo_bowl,so_follower,1000,observation.images.wrist,observation.images.top,426,8.0,18.81,1.065,observation.images.wrist,the name fits
+Ahi-Yu/so100_pengripD,so100,275,observation.images.WristCam,observation.images.FrontCam observation.images.TopCam,182,8.0,13.27,0.4,observation.images.WristCam,the name fits
+sage0316/pick_3objects_v2,omx_follower,156,observation.images.wrist,observation.images.front,276,8.0,16.775,1.355,observation.images.wrist,the name fits
+Eshwar-2123/pick_place_blue_cube_box_20260701_173533,so_follower,116,observation.images.wrist,observation.images.front,220,8.0,24.045,0.555,observation.images.wrist,the name fits
+LemonadeDai/so100_coca,so100,50,observation.images.wrist,observation.images.top,392,8.0,13.71,0.815,observation.images.wrist,the name fits
+hust123/so101_surface_inspect_20261215_100944,so_follower,45,observation.images.wrist,observation.images.top,365,8.0,3.805,1.305,observation.images.wrist,the name fits
+ankithreddy/so101_pickplace_tools,so101_follower,90,observation.images.images.wrist,observation.images.images.top,541,8.0,6.28,2.26,observation.images.images.wrist,the name fits
+Jiangeng/so100_413,so100,50,observation.images.wrist_left,observation.images.top,311,8.0,0.65,6.63,observation.images.top,another camera is on the wrist
+aakashv100/so101-pick-place-positions,so_follower,50,observation.images.gripper_cam,observation.images.top_cam,448,8.0,16.35,0.8,observation.images.gripper_cam,the name fits
+sachinkum0009/record-test2,so101_follower,52,observation.images.wrist,observation.images.front,117,8.0,6.56,2.265,observation.images.wrist,the name fits
+Octa7000/so101_pick_cube_hand,so_follower,51,observation.images.wrist,observation.images.front,245,8.0,5.075,0.45,observation.images.wrist,the name fits
+Leyo/pickplace2,,15,observation.images.wrist,observation.images.side,297,8.0,0.65,4.115,observation.images.side,another camera is on the wrist
+physicalairi/so101_1200ep_dataset_20260803_104129,so_follower,650,observation.images.wrist,observation.images.overhead,600,8.0,23.185,1.2,observation.images.wrist,the name fits
+sebastiandavidlee/record-skylark-test,so101_follower,8,observation.images.wrist,observation.images.front,86,8.0,10.305,0.75,observation.images.wrist,the name fits
+AivexRoboticsGroup/omy_f3m_Pickplace_260131,omy_f3m,138,observation.images.cam_wrist,observation.images.third_view,224,8.0,3.385,0.6,observation.images.cam_wrist,the name fits
+cerealkiller2527/so101_rayban_quality_assessment_002,so101_follower,39,observation.images.wrist,observation.images.front_top observation.images.side_left,398,8.0,11.945,0.505,observation.images.wrist,the name fits
+acyanbird/so100_test_red,so100,21,observation.images.wrist,observation.images.top,193,8.0,26.375,0.305,observation.images.wrist,the name fits
+MikelRubi/so101-pick-cube_20261024_223612,so_follower,49,observation.images.wrist,observation.images.front,268,8.0,15.9,0.95,observation.images.wrist,the name fits
+ckirk/recordtest,so101_follower,10,observation.images.wrist,observation.images.side observation.images.top,99,8.0,7.255,4.35,observation.images.wrist,the name fits
+Thorns07/so100_test_diffusion_grasp,so100,25,observation.images.eyeonhand,observation.images.laptop1,305,8.0,37.465,1.36,observation.images.eyeonhand,the name fits
+edge-inference/cohab-so101-pick-orange-dataset,so101_follower,100,observation.images.wrist,observation.images.front,383,8.0,21.41,0.4,observation.images.wrist,the name fits
+Guitar-Fan/ballhit2-record-test,so101_follower,30,observation.images.wrist,observation.images.side observation.images.top,154,8.0,15.57,0.8,observation.images.wrist,the name fits
+wockd/Pick-from-Shelf-1204-100,so101_follower,80,observation.images.wrist,observation.images.top,590,8.0,13.275,1.45,observation.images.wrist,the name fits
+BrennanDrake/record-test_20261213_193744,so_follower,10,observation.images.wrist,observation.images.front,114,8.0,0.7,7.035,observation.images.front,another camera is on the wrist
+HarikrishnaVydana/pick-place-redcube-3-cmaeras-complex-2-train,so_follower,126,observation.images.wrist,observation.images.side,253,8.0,19.14,1.6,observation.images.wrist,the name fits
+strainflow/SO-101_GR00T_4,so101_follower,40,observation.images.wrist,observation.images.front,261,8.0,0.25,0.255,,cannot tell
+kamada-riku/so101_pick_toy_v15.1,so_follower,55,observation.images.wrist,observation.images.top,463,8.0,3.72,0.3,observation.images.wrist,the name fits
+DylM0nster22/record-test,so101_follower,154,observation.images.wrist,observation.images.side observation.images.top,143,8.0,18.415,2.5,observation.images.wrist,the name fits
+strzero/pick_and_place_pen_in_cup,so_follower,50,observation.images.wrist,observation.images.top,307,8.0,4.41,0.45,observation.images.wrist,the name fits
+lirislab/lego_pick_video,gello,71,observation.images.wrist_camera,observation.images.side_camera,233,,,,,not readable: ValueError
+archerlinn/record-test,so101_follower,50,observation.images.wrist,observation.images.birdseye,93,8.0,2.4,0.86,,cannot tell
+Embodied-AI-Capstone/so101_blue_brick_in_cup_real,so_follower,20,observation.images.wrist,observation.images.front,231,8.0,21.38,0.6,observation.images.wrist,the name fits
+AaronGeissingerSTU/so101_push_v1,so_follower,77,observation.images.wrist,observation.images.top,346,8.0,18.65,7.965,observation.images.wrist,the name fits
+dtsybrik/SO-100-ACT-cat,so_follower,20,observation.images.wrist,observation.images.front,160,8.0,0.86,4.315,observation.images.front,another camera is on the wrist
+aHiroakiIshikawa/merged-so101-fold-towel-2camera-exact-stats,so_follower,216,observation.images.wrist,observation.images.top,299,8.0,6.845,0.86,observation.images.wrist,the name fits
+youto22/so101_new_task_02,so_follower,113,observation.images.wrist,observation.images.front,332,8.0,9.315,0.455,observation.images.wrist,the name fits
+luisomoreau/SO101_rubber_duck_picker,so_follower,103,observation.images.wrist,observation.images.Top,381,8.0,9.22,0.4,observation.images.wrist,the name fits
+0xNOY/so101_wn,so101_follower,133,observation.images.wrist,observation.images.top,366,8.0,23.82,0.505,observation.images.wrist,the name fits
+BobBobbson/so100_test_FIRST_DATA,so100,50,observation.images.wrist,observation.images.laptop,357,8.0,4.755,0.3,observation.images.wrist,the name fits
+RoboticsWithFra/so101_dropper_bowl_3pos4rot,so_follower,120,observation.images.wrist,observation.images.front,239,8.0,9.815,0.4,observation.images.wrist,the name fits
+ming326/gen3_pick,,35,observation.images.wrist_left,observation.images.third_people,220,8.0,0.905,0.45,,cannot tell
+qlOoOlp/H12_inspire_pickCan,Unitree_H12_Inspire,150,observation.images.cam_wrist,observation.images.cam_high,371,8.0,26.195,0.55,observation.images.cam_wrist,the name fits
+shreydan/so101_pick_place_2cam,so101,200,observation.images.wrist_cam,observation.images.top,216,8.0,7.41,0.1,observation.images.wrist_cam,the name fits
+GoldenPeel/so101-block-stacking-clean,so_follower,50,observation.images.wrist,observation.images.top,295,8.0,5.565,0.455,observation.images.wrist,the name fits
+dharak22/so101-red-eraser,so_follower,180,observation.images.gripper,observation.images.side,309,8.0,1.155,0.55,,cannot tell
+Olajuwondele/so101-record-test,so_follower,11,observation.images.wrist,observation.images.front,101,8.0,5.53,0.66,observation.images.wrist,the name fits
+Syntax-Terror-BV/omy_f3m_PickNPlaceDisndag1420,omy_f3m,50,observation.images.cam_wrist,observation.images.cam_top,367,8.0,10.005,0.7,observation.images.cam_wrist,the name fits
+ArturFrost/so101-ball-box-20260611-1538_20260611_153827,so_follower,50,observation.images.wrist,observation.images.front,223,8.0,5.73,0.355,observation.images.wrist,the name fits
+Yufeng1216/so101_pick_place,so_follower,50,observation.images.wrist,observation.images.top,223,8.0,14.77,0.5,observation.images.wrist,the name fits
+traceray/record-test,so101_follower,50,observation.images.wrist,observation.images.front,202,8.0,9.25,0.4,observation.images.wrist,the name fits
+kian2020/record-test,so_follower,20,observation.images.wrist,observation.images.front,103,8.0,0.56,10.105,observation.images.front,another camera is on the wrist
+abuod0/so101_vla_dataset_v21,so101_follower,20,observation.images.wrist,observation.images.top,268,8.0,5.33,2.815,observation.images.wrist,the name fits
+Emadodin/so101_pickplace_manual_extra_v1,so101,111,observation.images.wrist,observation.images.top,226,8.0,13.185,0.615,observation.images.wrist,the name fits
+VMuccio/picking_smolVLA,so_follower,60,observation.images.gripper,observation.images.top observation.images.front,258,8.0,9.31,0.3,observation.images.gripper,the name fits
+jpizarrom/lilkm-pick_cube_octo_qc_fql_newemb,,30,observation.images.wrist,observation.images.front,291,8.0,12.43,0.3,observation.images.wrist,the name fits
+vvrs/so101-pick-place,so_follower,110,observation.images.wrist,observation.images.side observation.images.overhead,240,8.0,6.17,2.06,observation.images.wrist,the name fits
+jdgxr9/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,266,8.0,15.8,0.4,observation.images.wrist,the name fits
+aaronsu11/so100_pick,so100,125,observation.images.wrist,observation.images.front,789,8.0,4.475,0.41,observation.images.wrist,the name fits
+euchxn/pick_strawberry_real2,omx_follower,30,observation.images.wrist,observation.images.front,213,8.0,18.27,1.06,observation.images.wrist,the name fits
+swanee22/so101_cube_fixed_20261209,so_follower,54,observation.images.wrist,observation.images.top,328,8.0,3.045,0.76,observation.images.wrist,the name fits
+Franc1sF/record-test,so101_follower,102,observation.images.left_wrist,observation.images.third_view,97,8.0,1.665,0.405,,cannot tell
+lenniunist/record-test_1,so101_follower,7,observation.images.wrist,observation.images.front,89,8.0,0.0,0.4,,cannot tell
+Yuzriha00/record-test,omx_follower,5,observation.images.wrist,observation.images.front,90,8.0,11.055,1.455,observation.images.wrist,the name fits
+theomishin/so101_fold_v1,so_follower,53,observation.images.wrist,observation.images.overhead,259,8.0,12.385,0.855,observation.images.wrist,the name fits
+pareshppp/so101_pick_place_v5,so_follower,67,observation.images.wrist,observation.images.top,274,8.0,18.19,0.505,observation.images.wrist,the name fits
+erikmchut/so101-vial-pick,so101_follower,81,observation.images.wrist,observation.images.external,239,8.0,4.515,0.35,observation.images.wrist,the name fits
+adungus/robo-pickplace-pp-v1,so100_follower,100,observation.images.gripper,observation.images.top,555,8.0,8.19,0.405,observation.images.gripper,the name fits
+Arururu12/lerobot_test2,ur5e_gello,7,observation.images.wrist,observation.images.front,95,8.0,14.14,0.5,observation.images.wrist,the name fits
+gijeanlab/record-test_all_pickplace,so_follower,8,observation.images.wrist,observation.images.overview,181,8.0,5.105,1.31,observation.images.wrist,the name fits
+chuckcode/record-test_20261031_173503,so_follower,5,observation.images.wrist,observation.images.top,96,8.0,15.57,0.35,observation.images.wrist,the name fits
+therarelab/medkit_bottle_pickplace_so100,so100_follower,140,observation.images.wrist,observation.images.overhead,201,8.0,17.685,0.4,observation.images.wrist,the name fits
+MeghanaM4/recordtest1,so101_follower,7,observation.images.wrist,observation.images.side observation.images.top,118,8.0,10.385,22.05,,cannot tell
+addisonhammer/so101_pick_pink_cube,so101_follower,57,observation.images.wrist,observation.images.overhead observation.images.side,276,8.0,3.76,0.955,observation.images.wrist,the name fits
+potato000/record-test,so_follower,101,observation.images.wrist,observation.images.top,170,8.0,8.715,0.9,observation.images.wrist,the name fits
+A4596-GMAIL/so101_pick_toy_251215-1,so101_follower,10,observation.images.wrist,observation.images.side,216,8.0,0.3,0.605,,cannot tell
+tachikoki/so101_pick_and_place_50,so101_follower,50,observation.images.wrist,observation.images.top observation.images.side,220,8.0,5.985,0.56,observation.images.wrist,the name fits
+Mekala02/so101_pick_place_variable_bin_2026-03-07,so101_follower_ros2,60,observation.images.wrist,observation.images.top,249,8.0,17.79,1.155,observation.images.wrist,the name fits
+jammin0319/so101_tape_to_box,so_follower,50,observation.images.wrist,observation.images.front,225,8.0,3.165,0.55,observation.images.wrist,the name fits
+d3d3shan/pick_block,so_follower,40,observation.images.wrist,observation.images.front,347,8.0,3.46,1.365,observation.images.wrist,the name fits
+ErfanRzt/so100_sort_cube,so_follower,142,observation.images.wrist,observation.images.front,208,8.0,14.09,0.3,observation.images.wrist,the name fits
+fbarbosa1/so101_embodied_tasks_v1,so_follower,100,observation.images.wrist,observation.images.top_down,296,8.0,20.855,0.45,observation.images.wrist,the name fits
+Parchnipp/record-test,so101_follower,51,observation.images.wrist,observation.images.front,145,8.0,10.6,0.2,observation.images.wrist,the name fits
+StrandsAgents/so101_arm1_fill_trim,so_follower,97,observation.images.wrist,observation.images.overhead,2989,8.0,2.62,0.35,,cannot tell
+joosma/record-test4,so101_follower,15,observation.images.wrist,observation.images.top,124,8.0,16.455,0.62,observation.images.wrist,the name fits
+telkaffash/mycobot-pickplace-full,mycobot320,190,observation.images.wrist,observation.images.top observation.images.front,216,8.0,5.35,2.315,observation.images.wrist,the name fits
+lipsop/so101-block-in-bin-100ep,so101_follower,100,observation.images.wrist,observation.images.front,409,8.0,2.975,0.2,,cannot tell
+infoslack/SO-101-ACT-big,so101_follower,80,observation.images.wrist,observation.images.front,272,8.0,16.42,0.46,observation.images.wrist,the name fits
+jinseonylee/SO101_PickAndPlace_Fruit,so101_follower,102,observation.images.wrist,observation.images.front,555,8.0,4.82,0.9,observation.images.wrist,the name fits
+Gurkinator/so100_pi0_pick_place,so100_follower,41,observation.images.wrist,observation.images.front,173,8.0,0.35,15.91,observation.images.front,another camera is on the wrist
+ssafy-d101/pick_key_left__base__2cam__o1,so_follower,50,observation.images.wrist_left,observation.images.front,375,8.0,4.25,0.41,observation.images.wrist_left,the name fits
+c299m/so101-pen-in-box-v2,so101_follower,130,observation.images.wrist,observation.images.front,297,8.0,0.655,0.35,,cannot tell
+Taka-Hashimoto/so101_glue_dataset,so101,51,observation.images.wrist,observation.images.laptop,466,8.0,4.505,1.955,observation.images.wrist,the name fits
+IndiaTechTeamSL2/blue-block-so101-50ep-swaped,so_follower,30,observation.images.wrist,observation.images.front,372,8.0,26.875,0.45,observation.images.wrist,the name fits
+HollyTan/so101_pick-place-v2.4_relative,so_follower,118,observation.images.wrist,observation.images.top observation.images.front,255,8.0,3.11,0.4,observation.images.wrist,the name fits
+madanto/so101-blue-right,so_follower,47,observation.images.wrist,observation.images.front,225,8.0,7.48,0.46,observation.images.wrist,the name fits
+poi69420/so101_red_screwdriver_to_yellow_container_extra_03_clean60,so_follower,136,observation.images.wrist,observation.images.top,230,8.0,10.94,0.7,observation.images.wrist,the name fits
+EdenYeager/so101-bolt-insert-hil,so_follower,150,observation.images.wrist,observation.images.front,1007,8.0,2.65,0.45,,cannot tell
+lerobot-omx/omx_pick_place_orange_doll,omx_follower,50,observation.images.wrist,observation.images.top,251,8.0,6.375,0.95,observation.images.wrist,the name fits
+CrawlAiHuggingFace/multiplied_so101_test,so101,50,observation.images.wrist,observation.images.laptop,263,8.0,19.985,0.955,observation.images.wrist,the name fits
+yiju2/so100-cup-one-nesting-v1_20260728_190534,so_follower,40,observation.images.hand,observation.images.top,213,8.0,0.655,10.07,observation.images.top,another camera is on the wrist
+knpt/so101_dr500_real_dagger_70,so101_follower,70,observation.images.wrist,observation.images.external,275,8.0,6.48,0.555,observation.images.wrist,the name fits
+ddduk/so101_pick_place_unified_success_v3,so_follower,128,observation.images.wrist,observation.images.top,254,8.0,2.31,0.805,,cannot tell
+T1g3rGE/so100_pick_doll_2,so100_follower,35,observation.images.wrist,observation.images.high,164,8.0,6.665,0.4,observation.images.wrist,the name fits
+kjydb/lerobot_test_028,ps_a_03_500_client,100,observation.images.wrist,observation.images.front,83,8.0,0.415,0.35,,cannot tell
+5hadytru/so101_bench_real,so101_follower,4367,observation.images.wrist,observation.images.overhead,1114,8.0,13.605,0.505,observation.images.wrist,the name fits
+subeenregmi/so101_redcube_basket_20261125_230155,so_follower,50,observation.images.wrist,observation.images.front,258,8.0,7.485,0.4,observation.images.wrist,the name fits
+jccj/so100_block_in_cup_at_home,so100_follower,48,observation.images.wrist_left,observation.images.top,210,8.0,8.64,0.655,observation.images.wrist_left,the name fits
+pfung/so100_test6G,so100,30,observation.images.cam_wrist,observation.images.cam_high,297,8.0,19.035,15.115,,cannot tell
+Aaronng456/SO-101_ACT-recordtest,so101_follower,21,observation.images.wrist,observation.images.top,186,8.0,5.705,0.405,observation.images.wrist,the name fits
+kiteml2/so101-pickup-tray,so_follower,31,observation.images.gripper,observation.images.top,496,8.0,6.925,0.655,observation.images.gripper,the name fits
+targabor/so100_ducktape_3cam,so100_follower,50,observation.images.wrist,observation.images.top observation.images.front,300,8.0,24.79,0.8,observation.images.wrist,the name fits
+Pavitpaul/so101_peg_transfer_v2,so_follower,201,observation.images.wrist,observation.images.top,262,8.0,20.485,0.4,observation.images.wrist,the name fits
+chanwook/so101_boat_in_basket_20260610_200641,so_follower,50,observation.images.wrist,observation.images.top,522,8.0,9.99,0.3,observation.images.wrist,the name fits
+hi-space/SO-ARM101-PICK-BANANA,so_follower,58,observation.images.wrist,observation.images.front,443,8.0,6.825,0.5,observation.images.wrist,the name fits
+mariofromars/so101_push_v1,so_follower,60,observation.images.wrist,observation.images.top,515,8.0,39.875,2.655,observation.images.wrist,the name fits
+kimy0420/record-test,omx_follower,31,observation.images.wrist,observation.images.front,87,8.0,5.935,2.25,observation.images.wrist,the name fits
+haru466/omx_f_pickup_redblock_in_joint_space_teleop5,omx_f,35,observation.images.hand_camera,observation.images.front_camera,266,8.0,5.565,0.805,observation.images.hand_camera,the name fits
+IKOBO/so101_red_cube_test003,so_follower,54,observation.images.wrist,observation.images.overhead,295,8.0,4.81,0.3,observation.images.wrist,the name fits
+maitereo/so100_bag_placement_20250426,so100,59,observation.images.gripper,observation.images.tabletop,342,8.0,10.28,0.305,observation.images.gripper,the name fits
+Serbronn/pick-tape-bowl,so100_follower,60,observation.images.wrist,observation.images.front,287,8.0,8.715,2.46,observation.images.wrist,the name fits
+maitf/record-test-16-fixed,so_follower,113,observation.images.wrist,observation.images.front,86,8.0,3.37,0.455,observation.images.wrist,the name fits
+BlackWhite123/so101_redball,so_follower,51,observation.images.wrist,observation.images.overhead,453,8.0,6.26,0.3,observation.images.wrist,the name fits
+wudixiaodingzai/record-test-30fps,so_follower,15,observation.images.wrist,observation.images.top,86,8.0,7.495,0.71,observation.images.wrist,the name fits
+XixinZhang/so101_yellow_flange,so_follower,120,observation.images.wrist,observation.images.front,293,8.0,8.865,0.4,observation.images.wrist,the name fits
+abdul004/so101_multi_task_v1,so101_follower,125,observation.images.wrist,observation.images.overhead,464,8.0,0.4,5.22,observation.images.overhead,another camera is on the wrist
+YonduHF/trossen_pick_granola_bars_3cam_v7,trossen_ai_solo,41,observation.images.cam_wrist,observation.images.cam_high observation.images.cam_front,518,8.0,20.635,1.5,observation.images.cam_wrist,the name fits
+TaeJun123123/so101_lego_drop_real_50,so_follower,50,observation.images.wrist,observation.images.front,256,8.0,0.5,0.405,,cannot tell
+theshirley/record-test_20261118_160336,omx_follower,5,observation.images.wrist,observation.images.top,97,8.0,2.625,0.4,,cannot tell
+tttonyalpha/so101_pick_cube_300_task1,so101_follower,302,observation.images.wrist,observation.images.top,228,8.0,6.43,0.3,observation.images.wrist,the name fits
+brcg3/so101_test,so101_follower,53,observation.images.wrist,observation.images.top,312,8.0,24.015,0.94,observation.images.wrist,the name fits
+tmhoanggg/so101-stack-cup,so_follower,56,observation.images.wrist,observation.images.front,225,8.0,0.4,16.15,observation.images.front,another camera is on the wrist
+erh-hack-team-ale/so100_pick_cube_20261017_185713,so_follower,82,observation.images.wrist,observation.images.front,221,8.0,14.09,0.3,observation.images.wrist,the name fits
+ameimei/r_b_g_expt_3_pick_place_pnp,so101_follower,96,observation.images.wrist,observation.images.front,216,8.0,17.765,0.555,observation.images.wrist,the name fits
+anthonyhchan/record-test-5,so_follower,31,observation.images.wrist,observation.images.top,113,8.0,29.13,0.55,observation.images.wrist,the name fits
+dhwlsgur/so101_eraser_random_v4,so_follower,192,observation.images.wrist,observation.images.front,383,8.0,20.585,0.3,observation.images.wrist,the name fits
+s3y/pick-and-place,so101_follower,101,observation.images.gripper,observation.images.scene,224,8.0,12.39,0.4,observation.images.gripper,the name fits
+Kripi/so101-chess-king-moves-real,so_follower,261,observation.images.wrist,observation.images.overhead,370,8.0,15.275,0.455,observation.images.wrist,the name fits
+iamtony-ca/pick_and_place_omx_100,omx_follower,102,observation.images.wrist,observation.images.front,578,8.0,0.5,17.625,observation.images.front,another camera is on the wrist
