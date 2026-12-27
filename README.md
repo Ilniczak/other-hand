@@ -5,6 +5,8 @@
 Robot recordings come with cameras named "left wrist", "right wrist", "wrist" or "top". I found no tool that checks whether the names are true, so I made one. It needs only the recording and
 no trained model: when only the left arm moves, only the camera on the left arm should see the world move.
 
+**[Look up 1,613 datasets in the browser](https://huggingface.co/spaces/Ilniczak/wrist-camera-check)**, nothing to install.
+
 ![Two wrist camera pictures. The left arm moves, but only the picture of the camera called right changes](media/swapped.gif)
 
 | Public recordings | Checked, with a clear answer | Wrong name |
