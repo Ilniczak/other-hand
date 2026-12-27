@@ -1,5 +1,7 @@
 # Other hand
 
+[![tests](https://github.com/Ilniczak/other-hand/actions/workflows/tests.yml/badge.svg)](https://github.com/Ilniczak/other-hand/actions/workflows/tests.yml)
+
 Robot recordings come with cameras named "left wrist", "right wrist", "wrist" or "top". I found no tool that checks whether the names are true, so I made one. It needs only the recording and
 no trained model: when only the left arm moves, only the camera on the left arm should see the world move.
 
